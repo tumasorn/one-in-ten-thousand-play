@@ -1,0 +1,781 @@
+{
+ "name": "town",
+ "tile": 32,
+ "width": 50,
+ "height": 40,
+ "pixelWidth": 1600,
+ "pixelHeight": 1280,
+ "chunks": [
+  {
+   "x": 0,
+   "y": 0,
+   "file": "ground_0_0.png"
+  },
+  {
+   "x": 1024,
+   "y": 0,
+   "file": "ground_1_0.png"
+  },
+  {
+   "x": 0,
+   "y": 1024,
+   "file": "ground_0_1.png"
+  },
+  {
+   "x": 1024,
+   "y": 1024,
+   "file": "ground_1_1.png"
+  }
+ ],
+ "objectTypes": {
+  "frangipani": {
+   "file": "objects/frangipani.png",
+   "w": 64,
+   "h": 64,
+   "block": [
+    16,
+    10
+   ]
+  },
+  "palm": {
+   "file": "objects/palm.png",
+   "w": 80,
+   "h": 104,
+   "block": [
+    16,
+    10
+   ]
+  },
+  "flowers": {
+   "file": "objects/flowers.png",
+   "w": 48,
+   "h": 36,
+   "block": null
+  },
+  "pots": {
+   "file": "objects/pots.png",
+   "w": 48,
+   "h": 40,
+   "block": [
+    30,
+    10
+   ]
+  },
+  "lanterns": {
+   "file": "objects/lanterns.png",
+   "w": 40,
+   "h": 72,
+   "block": [
+    10,
+    8
+   ]
+  },
+  "bush": {
+   "file": "objects/bush.png",
+   "w": 64,
+   "h": 64,
+   "block": [
+    30,
+    10
+   ]
+  },
+  "stilt_house": {
+   "file": "objects/stilt_house.png",
+   "w": 224,
+   "h": 202,
+   "block": [
+    170,
+    50
+   ]
+  },
+  "shop_house": {
+   "file": "objects/shop_house.png",
+   "w": 202,
+   "h": 179,
+   "block": [
+    150,
+    46
+   ]
+  },
+  "stall": {
+   "file": "objects/stall.png",
+   "w": 64,
+   "h": 64,
+   "block": [
+    56,
+    20
+   ]
+  },
+  "teak_house": {
+   "file": "objects/teak_house.png",
+   "w": 208,
+   "h": 208,
+   "block": [
+    150,
+    46
+   ]
+  },
+  "veg_shop": {
+   "file": "objects/veg_shop.png",
+   "w": 166,
+   "h": 146,
+   "block": [
+    130,
+    40
+   ]
+  },
+  "umbrella_stall": {
+   "file": "objects/umbrella_stall.png",
+   "w": 64,
+   "h": 64,
+   "block": [
+    44,
+    16
+   ]
+  },
+  "fruit_cart": {
+   "file": "objects/fruit_cart.png",
+   "w": 56,
+   "h": 48,
+   "block": [
+    40,
+    14
+   ]
+  },
+  "crates": {
+   "file": "objects/crates.png",
+   "w": 48,
+   "h": 40,
+   "block": [
+    32,
+    12
+   ]
+  }
+ },
+ "objects": [
+  {
+   "type": "frangipani",
+   "x": 1136,
+   "y": 96
+  },
+  {
+   "type": "frangipani",
+   "x": 1296,
+   "y": 96
+  },
+  {
+   "type": "frangipani",
+   "x": 1008,
+   "y": 96
+  },
+  {
+   "type": "frangipani",
+   "x": 400,
+   "y": 96
+  },
+  {
+   "type": "bush",
+   "x": 592,
+   "y": 96
+  },
+  {
+   "type": "bush",
+   "x": 528,
+   "y": 96
+  },
+  {
+   "type": "flowers",
+   "x": 1488,
+   "y": 96
+  },
+  {
+   "type": "flowers",
+   "x": 176,
+   "y": 96
+  },
+  {
+   "type": "flowers",
+   "x": 272,
+   "y": 96
+  },
+  {
+   "type": "flowers",
+   "x": 48,
+   "y": 96
+  },
+  {
+   "type": "flowers",
+   "x": 112,
+   "y": 96
+  },
+  {
+   "type": "flowers",
+   "x": 1552,
+   "y": 96
+  },
+  {
+   "type": "palm",
+   "x": 1392,
+   "y": 160
+  },
+  {
+   "type": "flowers",
+   "x": 1200,
+   "y": 160
+  },
+  {
+   "type": "flowers",
+   "x": 1488,
+   "y": 160
+  },
+  {
+   "type": "flowers",
+   "x": 1552,
+   "y": 160
+  },
+  {
+   "type": "flowers",
+   "x": 48,
+   "y": 160
+  },
+  {
+   "type": "bush",
+   "x": 368,
+   "y": 192
+  },
+  {
+   "type": "flowers",
+   "x": 432,
+   "y": 192
+  },
+  {
+   "type": "flowers",
+   "x": 1264,
+   "y": 224
+  },
+  {
+   "type": "flowers",
+   "x": 976,
+   "y": 224
+  },
+  {
+   "type": "flowers",
+   "x": 720,
+   "y": 224
+  },
+  {
+   "type": "teak_house",
+   "x": 560,
+   "y": 256
+  },
+  {
+   "type": "bush",
+   "x": 368,
+   "y": 256
+  },
+  {
+   "type": "flowers",
+   "x": 1328,
+   "y": 256
+  },
+  {
+   "type": "flowers",
+   "x": 48,
+   "y": 256
+  },
+  {
+   "type": "lanterns",
+   "x": 720,
+   "y": 288
+  },
+  {
+   "type": "lanterns",
+   "x": 912,
+   "y": 288
+  },
+  {
+   "type": "stilt_house",
+   "x": 1104,
+   "y": 288
+  },
+  {
+   "type": "flowers",
+   "x": 336,
+   "y": 320
+  },
+  {
+   "type": "palm",
+   "x": 48,
+   "y": 352
+  },
+  {
+   "type": "flowers",
+   "x": 720,
+   "y": 384
+  },
+  {
+   "type": "flowers",
+   "x": 240,
+   "y": 416
+  },
+  {
+   "type": "flowers",
+   "x": 304,
+   "y": 416
+  },
+  {
+   "type": "pots",
+   "x": 112,
+   "y": 416
+  },
+  {
+   "type": "flowers",
+   "x": 1520,
+   "y": 448
+  },
+  {
+   "type": "flowers",
+   "x": 688,
+   "y": 448
+  },
+  {
+   "type": "pots",
+   "x": 1392,
+   "y": 448
+  },
+  {
+   "type": "umbrella_stall",
+   "x": 624,
+   "y": 480
+  },
+  {
+   "type": "umbrella_stall",
+   "x": 1008,
+   "y": 480
+  },
+  {
+   "type": "flowers",
+   "x": 48,
+   "y": 480
+  },
+  {
+   "type": "flowers",
+   "x": 304,
+   "y": 480
+  },
+  {
+   "type": "lanterns",
+   "x": 720,
+   "y": 512
+  },
+  {
+   "type": "lanterns",
+   "x": 912,
+   "y": 512
+  },
+  {
+   "type": "stall",
+   "x": 400,
+   "y": 544
+  },
+  {
+   "type": "stall",
+   "x": 1328,
+   "y": 544
+  },
+  {
+   "type": "shop_house",
+   "x": 176,
+   "y": 544
+  },
+  {
+   "type": "veg_shop",
+   "x": 1456,
+   "y": 576
+  },
+  {
+   "type": "umbrella_stall",
+   "x": 304,
+   "y": 768
+  },
+  {
+   "type": "umbrella_stall",
+   "x": 1360,
+   "y": 768
+  },
+  {
+   "type": "flowers",
+   "x": 1552,
+   "y": 768
+  },
+  {
+   "type": "flowers",
+   "x": 176,
+   "y": 768
+  },
+  {
+   "type": "flowers",
+   "x": 1104,
+   "y": 768
+  },
+  {
+   "type": "stall",
+   "x": 432,
+   "y": 800
+  },
+  {
+   "type": "crates",
+   "x": 368,
+   "y": 800
+  },
+  {
+   "type": "crates",
+   "x": 1296,
+   "y": 800
+  },
+  {
+   "type": "crates",
+   "x": 240,
+   "y": 800
+  },
+  {
+   "type": "flowers",
+   "x": 80,
+   "y": 800
+  },
+  {
+   "type": "lanterns",
+   "x": 720,
+   "y": 832
+  },
+  {
+   "type": "lanterns",
+   "x": 912,
+   "y": 832
+  },
+  {
+   "type": "stall",
+   "x": 1168,
+   "y": 832
+  },
+  {
+   "type": "shop_house",
+   "x": 1456,
+   "y": 896
+  },
+  {
+   "type": "frangipani",
+   "x": 112,
+   "y": 896
+  },
+  {
+   "type": "fruit_cart",
+   "x": 656,
+   "y": 928
+  },
+  {
+   "type": "flowers",
+   "x": 720,
+   "y": 928
+  },
+  {
+   "type": "fruit_cart",
+   "x": 944,
+   "y": 960
+  },
+  {
+   "type": "frangipani",
+   "x": 48,
+   "y": 992
+  },
+  {
+   "type": "frangipani",
+   "x": 560,
+   "y": 992
+  },
+  {
+   "type": "palm",
+   "x": 1040,
+   "y": 992
+  },
+  {
+   "type": "bush",
+   "x": 656,
+   "y": 992
+  },
+  {
+   "type": "fruit_cart",
+   "x": 1424,
+   "y": 1024
+  },
+  {
+   "type": "flowers",
+   "x": 208,
+   "y": 1024
+  },
+  {
+   "type": "flowers",
+   "x": 720,
+   "y": 1024
+  },
+  {
+   "type": "pots",
+   "x": 912,
+   "y": 1024
+  },
+  {
+   "type": "bush",
+   "x": 976,
+   "y": 1056
+  },
+  {
+   "type": "flowers",
+   "x": 1552,
+   "y": 1056
+  },
+  {
+   "type": "flowers",
+   "x": 1488,
+   "y": 1056
+  },
+  {
+   "type": "lanterns",
+   "x": 720,
+   "y": 1088
+  },
+  {
+   "type": "lanterns",
+   "x": 912,
+   "y": 1088
+  },
+  {
+   "type": "umbrella_stall",
+   "x": 624,
+   "y": 1088
+  },
+  {
+   "type": "frangipani",
+   "x": 144,
+   "y": 1088
+  },
+  {
+   "type": "bush",
+   "x": 528,
+   "y": 1088
+  },
+  {
+   "type": "flowers",
+   "x": 1424,
+   "y": 1088
+  },
+  {
+   "type": "flowers",
+   "x": 240,
+   "y": 1088
+  },
+  {
+   "type": "pots",
+   "x": 304,
+   "y": 1088
+  },
+  {
+   "type": "pots",
+   "x": 368,
+   "y": 1088
+  },
+  {
+   "type": "flowers",
+   "x": 48,
+   "y": 1088
+  },
+  {
+   "type": "flowers",
+   "x": 1040,
+   "y": 1088
+  },
+  {
+   "type": "flowers",
+   "x": 1136,
+   "y": 1120
+  },
+  {
+   "type": "flowers",
+   "x": 464,
+   "y": 1120
+  },
+  {
+   "type": "pots",
+   "x": 1552,
+   "y": 1120
+  },
+  {
+   "type": "crates",
+   "x": 688,
+   "y": 1152
+  },
+  {
+   "type": "crates",
+   "x": 976,
+   "y": 1152
+  },
+  {
+   "type": "flowers",
+   "x": 400,
+   "y": 1152
+  },
+  {
+   "type": "flowers",
+   "x": 240,
+   "y": 1152
+  },
+  {
+   "type": "flowers",
+   "x": 48,
+   "y": 1152
+  },
+  {
+   "type": "flowers",
+   "x": 304,
+   "y": 1152
+  },
+  {
+   "type": "pots",
+   "x": 1072,
+   "y": 1152
+  },
+  {
+   "type": "flowers",
+   "x": 1168,
+   "y": 1184
+  },
+  {
+   "type": "flowers",
+   "x": 1296,
+   "y": 1184
+  },
+  {
+   "type": "flowers",
+   "x": 1360,
+   "y": 1184
+  },
+  {
+   "type": "pots",
+   "x": 1232,
+   "y": 1184
+  },
+  {
+   "type": "pots",
+   "x": 912,
+   "y": 1184
+  },
+  {
+   "type": "flowers",
+   "x": 304,
+   "y": 1216
+  },
+  {
+   "type": "pots",
+   "x": 48,
+   "y": 1216
+  },
+  {
+   "type": "stilt_house",
+   "x": 528,
+   "y": 1248
+  },
+  {
+   "type": "stilt_house",
+   "x": 1488,
+   "y": 1248
+  },
+  {
+   "type": "flowers",
+   "x": 688,
+   "y": 1248
+  },
+  {
+   "type": "flowers",
+   "x": 1168,
+   "y": 1248
+  },
+  {
+   "type": "flowers",
+   "x": 1328,
+   "y": 1248
+  },
+  {
+   "type": "pots",
+   "x": 368,
+   "y": 1248
+  },
+  {
+   "type": "flowers",
+   "x": 1232,
+   "y": 1248
+  },
+  {
+   "type": "teak_house",
+   "x": 176,
+   "y": 1280
+  },
+  {
+   "type": "veg_shop",
+   "x": 1040,
+   "y": 1280
+  }
+ ],
+ "blockedTerrains": [],
+ "grid": [
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaacccccccaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaacccccccaabbbbbaaacccccccaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaacccccccaabbbbbaaacccccccaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaacccccccaabbbbbaaacccccccaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaacccccccaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaacccccccaaaabbbbbaaaaaacccccccaaaaaaaaa",
+  "aacccccccaaacccccccaaaabbbbbbbaaaacccccccaaaaaaaaa",
+  "aacccccccaaacccccccaabbbbbbbbbbaaacccccccaccccccca",
+  "aacccccccaaacccccccabbbbbbbbbbbbaacccccccaccccccca",
+  "aaaaaaaaaaaaaacccaabbbbbbbbbbbbbbaaacccaaaaaaaaaaa",
+  "bbbbbbbbbbbbbbbcbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb",
+  "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbbb",
+  "aaaaaaaaaacccccccccccccbbbbbbbbbbaaaacccaaaaaaaaaa",
+  "aaaaaaaaacccccccccccccccbbbbbbbbaaaaacccaaaaaaaaaa",
+  "aaaaaaaaaccccccccccccccbbbbbbbbaaaaaacccaaccccccca",
+  "aaaaaaaaacccaaaaaaaaaaabbbbbbbaaaaaaacccaaccccccca",
+  "aaaaaaaaacccaaaaaaaaaaabbbbbaaaaaaaaacccaaccccccca",
+  "aaaaaaacccccccaaaaaaaaabbbbbaaaaaaaaacccaaccccccca",
+  "aaaaaaacccccccaaaaaaaaabbbbbaaaaaaaaacccaaaaaaaaaa",
+  "aaaaaaacccccccaaaaaaaaabbbbbaaaaaaaaacccaaaaaaaaaa",
+  "aaaaaaacccccccaaaaaaaaabbbbbaaaaaaaacccccccaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaacccccccaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaacccccccaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaacccccccaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaacccccccaaabbbbbaaaaaaaaaaaaaaaccccccc",
+  "aacccccccaaaacccccccaaabbbbbacccccccaaaaaaaccccccc",
+  "aacccccccaaaacccccccaaabbbbbacccccccaaaaaaaccccccc",
+  "aacccccccaaaacccccccaaabbbbbacccccccaaaaaaaccccccc"
+ ],
+ "legend": {
+  "a": "grass",
+  "b": "cobble",
+  "c": "dirt"
+ },
+ "markers": {
+  "spawn": [
+   25,
+   25
+  ]
+ }
+}

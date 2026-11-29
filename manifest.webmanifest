@@ -1,0 +1,14 @@
+{
+  "name": "หนึ่งในหมื่น — One in Ten Thousand",
+  "short_name": "หนึ่งในหมื่น",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a1726",
+  "theme_color": "#1a1726",
+  "icons": [
+    { "src": "assets/app-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

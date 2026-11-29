@@ -1,0 +1,154 @@
+{
+ "boar": {
+  "w": 48,
+  "h": 50,
+  "anchor": [
+   0.5,
+   0.96
+  ],
+  "facing": "left",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "butterfly": {
+  "w": 46,
+  "h": 44,
+  "anchor": [
+   0.5,
+   0.9545
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "cat": {
+  "w": 46,
+  "h": 47,
+  "anchor": [
+   0.4891,
+   0.9362
+  ],
+  "facing": "left",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "frog": {
+  "w": 48,
+  "h": 43,
+  "anchor": [
+   0.5,
+   0.9535
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "mushroom": {
+  "w": 44,
+  "h": 44,
+  "anchor": [
+   0.5227,
+   0.9545
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "slime": {
+  "w": 44,
+  "h": 47,
+  "anchor": [
+   0.5114,
+   0.9574
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "treant": {
+  "w": 128,
+  "h": 128,
+  "anchor": [
+   0.5,
+   0.9453
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "wolf": {
+  "w": 49,
+  "h": 52,
+  "anchor": [
+   0.4898,
+   0.9615
+  ],
+  "facing": "left",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ }
+}

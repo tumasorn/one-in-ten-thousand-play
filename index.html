@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1a1726">
+<title>หนึ่งในหมื่น</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/app-icon-192.png">
+<link rel="apple-touch-icon" href="assets/app-icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="hud" class="hidden">
+  <div class="hud-top">
+    <div class="hud-left">
+      <div class="lv"><b id="hud-lv">Lv 1</b> <span id="hud-zone">เมืองหมื่นดวง</span> <span id="hud-clock">☀️</span></div>
+      <div class="bar hp"><i id="hud-hp"></i><span id="hud-hp-t"></span></div>
+      <div class="bar mp"><i id="hud-mp"></i><span id="hud-mp-t"></span></div>
+      <div class="bar xp"><i id="hud-xp"></i></div>
+      <div class="rate" id="hud-rate"></div>
+    </div>
+    <div class="hud-menu">
+      <button data-open="bag"><img class="ic" src="assets/ui/icons/bag.png" alt=""><span>กระเป๋า</span></button>
+      <button data-open="char"><img class="ic" src="assets/ui/icons/char.png" alt=""><span>ตัวละคร</span></button>
+      <button data-open="trade"><img class="ic" src="assets/ui/icons/trade.png" alt=""><span>แลกของ</span></button>
+      <button data-open="menu"><img class="ic" src="assets/ui/icons/menu.png" alt=""><span>เมนู</span></button>
+      <button data-open="drops" class="hm-drops"><b class="ic-emo" aria-hidden="true">📜</b><span>ดรอป</span></button>
+    </div>
+  </div>
+  <div id="toasts"></div>
+  <div id="boss-bar" class="hidden"><span id="boss-name"></span><div class="bar boss"><i id="boss-hp"></i><span id="boss-num"></span></div></div>
+  <div class="hud-bottom">
+    <div id="stick"><div id="stick-knob"></div></div>
+    <div class="actions">
+      <button id="btn-talk" class="hidden"><img class="ic" src="assets/ui/icons/talk.png" alt=""><span id="btn-talk-t">คุย</span></button>
+      <div id="atk-mode" class="seg" role="radiogroup" aria-label="โหมดโจมตี">
+        <button data-m="manual" class="on" role="radio" aria-checked="true">✋ ปกติ</button>
+        <button data-m="auto" role="radio" aria-checked="false"><img class="ic" src="assets/ui/icons/auto.png" alt="">อัตโนมัติ</button>
+      </div>
+      <button id="btn-potion"><img class="ic" src="assets/ui/icons/potion.png" alt=""><span>ดื่มยา</span></button>
+      <button id="btn-sk1" class="skbtn" aria-label="สกิลช่อง 1"><span class="sk-ic">＋</span><span class="sk-name">ว่าง</span></button>
+      <button id="btn-sk2" class="skbtn" aria-label="สกิลช่อง 2"><span class="sk-ic">＋</span><span class="sk-name">ว่าง</span></button>
+      <button id="btn-attack" aria-label="โจมตี (กดค้าง)"><img class="ic" src="assets/icons/i0.png" alt=""><span>โจมตี</span></button>
+    </div>
+  </div>
+</div>
+<div id="banner" class="hidden"></div>
+<div id="modal" class="hidden"><div class="panel"><button class="close" aria-label="ปิด">✕</button><div id="modal-body"></div></div></div>
+<div id="loading"><div class="ld-card"><div class="ld-title">หนึ่งในหมื่น</div><div class="ld-sub">ONE IN TEN THOUSAND</div><div class="ld-bar"><i id="load-bar"></i></div><div class="ld-pct">กำลังโหลด… <span id="load-pct"></span></div><div class="ld-tip" id="load-tip"></div></div></div>
+<script src="vendor/phaser.min.js"></script>
+<script src="vendor/qrcode.js"></script>
+<script src="vendor/jsQR.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
