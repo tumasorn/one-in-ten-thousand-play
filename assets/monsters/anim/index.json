@@ -150,5 +150,157 @@
    "attack": 7,
    "death": 9
   }
+ },
+ "crab": {
+  "w": 47,
+  "h": 49,
+  "anchor": [
+   0.4894,
+   0.9592
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "croc": {
+  "w": 48,
+  "h": 45,
+  "anchor": [
+   0.5,
+   0.9556
+  ],
+  "facing": "left",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "eel": {
+  "w": 47,
+  "h": 48,
+  "anchor": [
+   0.5,
+   0.9375
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "gull": {
+  "w": 49,
+  "h": 48,
+  "anchor": [
+   0.5,
+   0.9583
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "kraken": {
+  "w": 121,
+  "h": 115,
+  "anchor": [
+   0.4959,
+   0.9565
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "lantern": {
+  "w": 44,
+  "h": 43,
+  "anchor": [
+   0.5,
+   0.9535
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "seasnake": {
+  "w": 48,
+  "h": 48,
+  "anchor": [
+   0.5104,
+   0.9583
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
+ },
+ "turtle": {
+  "w": 46,
+  "h": 50,
+  "anchor": [
+   0.5,
+   0.96
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 7,
+   "death": 9
+  }
  }
 }
