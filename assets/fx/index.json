@@ -1,0 +1,497 @@
+{
+ "fireball": {
+  "frames": 11,
+  "fps": 14.08,
+  "w": 96,
+  "h": 96,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
+ },
+ "frost_nova": {
+  "frames": 7,
+  "fps": 14.08,
+  "w": 284,
+  "h": 112,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
+ },
+ "taunt_roar": {
+  "frames": 7,
+  "fps": 14.08,
+  "w": 284,
+  "h": 112,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
+ },
+ "judgement_ring": {
+  "frames": 7,
+  "fps": 14.08,
+  "w": 284,
+  "h": 112,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
+ },
+ "judgement_pillar": {
+  "frames": 31,
+  "fps": 26.32,
+  "w": 216,
+  "h": 204,
+  "origin": [
+   0.5,
+   0.9118
+  ],
+  "loop": false
+ },
+ "chain_hit": {
+  "frames": 31,
+  "fps": 40.0,
+  "w": 200,
+  "h": 120,
+  "origin": [
+   0.5,
+   0.55
+  ],
+  "loop": false
+ },
+ "meteor": {
+  "frames": 32,
+  "fps": 22.22,
+  "w": 113,
+  "h": 108,
+  "origin": [
+   0.4867,
+   0.7685
+  ],
+  "loop": false
+ },
+ "arcane_circle": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 504,
+  "h": 196,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": true
+ },
+ "shield_bash": {
+  "frames": 5,
+  "fps": 15.87,
+  "w": 69,
+  "h": 64,
+  "origin": [
+   0.4783,
+   0.5156
+  ],
+  "loop": false
+ },
+ "bulwark": {
+  "frames": 16,
+  "fps": 12.05,
+  "w": 114,
+  "h": 77,
+  "origin": [
+   0.5,
+   0.7403
+  ],
+  "loop": true
+ },
+ "golden_guard": {
+  "frames": 16,
+  "fps": 12.05,
+  "w": 114,
+  "h": 77,
+  "origin": [
+   0.5,
+   0.7403
+  ],
+  "loop": true
+ },
+ "flurry": {
+  "frames": 6,
+  "fps": 15.87,
+  "w": 96,
+  "h": 96,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
+ },
+ "royal_decree": {
+  "frames": 8,
+  "fps": 12.05,
+  "w": 96,
+  "h": 112,
+  "origin": [
+   0.5,
+   0.875
+  ],
+  "loop": true
+ },
+ "retainer_sigil": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 80,
+  "h": 62,
+  "origin": [
+   0.5,
+   0.7097
+  ],
+  "loop": true
+ },
+ "atk_slash": {
+  "frames": 6,
+  "fps": 22.22,
+  "w": 96,
+  "h": 96,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
+ },
+ "atk_thrust": {
+  "frames": 4,
+  "fps": 23.81,
+  "w": 75,
+  "h": 51,
+  "origin": [
+   0.88,
+   0.4706
+  ],
+  "loop": false
+ },
+ "mage_orb": {
+  "frames": 8,
+  "fps": 12.05,
+  "w": 48,
+  "h": 48,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": true
+ },
+ "mage_hit": {
+  "frames": 5,
+  "fps": 15.87,
+  "w": 64,
+  "h": 64,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
+ },
+ "lightning": {
+  "frames": 8,
+  "fps": 14.08,
+  "w": 88,
+  "h": 138,
+  "origin": [
+   0.5,
+   0.8188
+  ],
+  "loop": false
+ },
+ "heal": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 80,
+  "h": 112,
+  "origin": [
+   0.5,
+   0.8214
+  ],
+  "loop": true
+ },
+ "flame": {
+  "frames": 8,
+  "fps": 10.0,
+  "w": 48,
+  "h": 76,
+  "origin": [
+   0.5,
+   0.7632
+  ],
+  "loop": true
+ },
+ "ice_bubble": {
+  "frames": 8,
+  "fps": 10.0,
+  "w": 96,
+  "h": 96,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": true
+ },
+ "gold_bubble": {
+  "frames": 8,
+  "fps": 10.0,
+  "w": 96,
+  "h": 96,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": true
+ },
+ "glint": {
+  "frames": 30,
+  "fps": 10.0,
+  "w": 160,
+  "h": 120,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
+ },
+ "spark_w": {
+  "frames": 7,
+  "fps": 15.87,
+  "w": 64,
+  "h": 35,
+  "origin": [
+   0.5156,
+   0.4857
+  ],
+  "loop": false
+ },
+ "ring_w": {
+  "frames": 7,
+  "fps": 14.08,
+  "w": 116,
+  "h": 50,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
+ },
+ "dust_w": {
+  "frames": 9,
+  "fps": 12.05,
+  "w": 73,
+  "h": 52,
+  "origin": [
+   0.5205,
+   0.6154
+  ],
+  "loop": false
+ },
+ "pillar_w": {
+  "frames": 11,
+  "fps": 14.08,
+  "w": 72,
+  "h": 122,
+  "origin": [
+   0.5,
+   0.8689
+  ],
+  "loop": false
+ },
+ "stun": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 39,
+  "h": 23,
+  "origin": [
+   0.4872,
+   0.6522
+  ],
+  "loop": true
+ },
+ "blue_orb": {
+  "frames": 8,
+  "fps": 12.05,
+  "w": 54,
+  "h": 25,
+  "origin": [
+   0.7593,
+   0.48
+  ],
+  "loop": true
+ },
+ "fire_orb": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 74,
+  "h": 28,
+  "origin": [
+   0.8514,
+   0.5357
+  ],
+  "loop": true
+ },
+ "glow_w": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 38,
+  "h": 18,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": true
+ },
+ "thorns": {
+  "frames": 15,
+  "fps": 14.08,
+  "w": 83,
+  "h": 73,
+  "origin": [
+   0.494,
+   0.6164
+  ],
+  "loop": false
+ },
+ "motes_w": {
+  "frames": 24,
+  "fps": 12.05,
+  "w": 58,
+  "h": 30,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": true
+ },
+ "spin_w": {
+  "frames": 10,
+  "fps": 15.87,
+  "w": 100,
+  "h": 48,
+  "origin": [
+   0.48,
+   0.4792
+  ],
+  "loop": false
+ },
+ "arcs": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 43,
+  "h": 49,
+  "origin": [
+   0.4884,
+   0.5306
+  ],
+  "loop": true
+ },
+ "embers": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 38,
+  "h": 48,
+  "origin": [
+   0.4211,
+   0.8958
+  ],
+  "loop": true
+ },
+ "heal_plus": {
+  "frames": 12,
+  "fps": 14.08,
+  "w": 36,
+  "h": 60,
+  "origin": [
+   0.5,
+   0.7
+  ],
+  "loop": false
+ },
+ "fireflies": {
+  "frames": 16,
+  "fps": 10.0,
+  "w": 90,
+  "h": 74,
+  "origin": [
+   0.4778,
+   0.4189
+  ],
+  "loop": true
+ },
+ "leaves_w": {
+  "frames": 16,
+  "fps": 10.0,
+  "w": 95,
+  "h": 102,
+  "origin": [
+   0.5368,
+   0.4608
+  ],
+  "loop": true
+ },
+ "twinkles": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 40,
+  "h": 60,
+  "origin": [
+   0.325,
+   0.5
+  ],
+  "loop": true
+ },
+ "portal_sigil": {
+  "frames": 16,
+  "fps": 10.0,
+  "w": 74,
+  "h": 36,
+  "origin": [
+   0.5,
+   0.5556
+  ],
+  "loop": true
+ },
+ "level_up": {
+  "frames": 13,
+  "fps": 14.08,
+  "w": 60,
+  "h": 99,
+  "origin": [
+   0.5,
+   0.8687
+  ],
+  "loop": false
+ },
+ "arrow": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 23,
+  "h": 16,
+  "origin": [
+   0.4783,
+   0.3125
+  ],
+  "loop": true
+ },
+ "zap": {
+  "frames": 6,
+  "fps": 20.0,
+  "w": 128,
+  "h": 32,
+  "origin": [
+   0.0312,
+   0.5
+  ],
+  "loop": false
+ }
+}
