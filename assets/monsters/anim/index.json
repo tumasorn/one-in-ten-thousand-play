@@ -511,5 +511,473 @@
    "attack": 7,
    "death": 9
   }
+ },
+ "asura": {
+  "w": 86,
+  "h": 85,
+  "anchor": [
+   0.5116,
+   0.9765
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "calf": {
+  "w": 47,
+  "h": 45,
+  "anchor": [
+   0.5,
+   0.9333
+  ],
+  "facing": "left",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "chick": {
+  "w": 48,
+  "h": 44,
+  "anchor": [
+   0.5104,
+   0.9545
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "crocwhelp": {
+  "w": 46,
+  "h": 42,
+  "anchor": [
+   0.5,
+   0.9524
+  ],
+  "facing": "left",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "demonfish": {
+  "w": 44,
+  "h": 42,
+  "anchor": [
+   0.5114,
+   0.881
+  ],
+  "facing": "left",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "firecub": {
+  "w": 46,
+  "h": 47,
+  "anchor": [
+   0.4891,
+   0.9362
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "firelion": {
+  "w": 66,
+  "h": 88,
+  "anchor": [
+   0.5152,
+   0.9659
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "ghost": {
+  "w": 40,
+  "h": 35,
+  "anchor": [
+   0.5,
+   0.9143
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "hera": {
+  "w": 84,
+  "h": 83,
+  "anchor": [
+   0.5179,
+   0.9759
+  ],
+  "facing": "right",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "karawek": {
+  "w": 48,
+  "h": 49,
+  "anchor": [
+   0.5104,
+   0.9592
+  ],
+  "facing": "right",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "kinnaree": {
+  "w": 83,
+  "h": 83,
+  "anchor": [
+   0.5,
+   0.9759
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "kotchasi": {
+  "w": 77,
+  "h": 85,
+  "anchor": [
+   0.539,
+   0.9765
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "kumbhan": {
+  "w": 76,
+  "h": 85,
+  "anchor": [
+   0.4671,
+   0.9765
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "makara": {
+  "w": 84,
+  "h": 83,
+  "anchor": [
+   0.4881,
+   0.9639
+  ],
+  "facing": "left",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "monkey": {
+  "w": 44,
+  "h": 45,
+  "anchor": [
+   0.5227,
+   0.9556
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "monkeyking": {
+  "w": 81,
+  "h": 85,
+  "anchor": [
+   0.5679,
+   0.9765
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "nagahatch": {
+  "w": 38,
+  "h": 44,
+  "anchor": [
+   0.5,
+   0.9545
+  ],
+  "facing": "right",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "nagaking": {
+  "w": 85,
+  "h": 85,
+  "anchor": [
+   0.5059,
+   0.9765
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "nagawraith": {
+  "w": 85,
+  "h": 83,
+  "anchor": [
+   0.5353,
+   0.9759
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "rollrock": {
+  "w": 46,
+  "h": 44,
+  "anchor": [
+   0.5,
+   0.9318
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "shadowsnake": {
+  "w": 43,
+  "h": 44,
+  "anchor": [
+   0.5233,
+   0.9545
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "stoneguard": {
+  "w": 85,
+  "h": 86,
+  "anchor": [
+   0.5059,
+   0.9767
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "stormcloud": {
+  "w": 43,
+  "h": 43,
+  "anchor": [
+   0.5,
+   0.9535
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
+ },
+ "thunderbird": {
+  "w": 85,
+  "h": 87,
+  "anchor": [
+   0.5,
+   0.9655
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "vayu": {
+  "w": 77,
+  "h": 84,
+  "anchor": [
+   0.5065,
+   0.9524
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "yakimp": {
+  "w": 45,
+  "h": 45,
+  "anchor": [
+   0.5778,
+   0.9556
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6
+  }
  }
 }
