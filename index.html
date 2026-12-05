@@ -22,14 +22,17 @@
       <div class="rate" id="hud-rate"></div>
     </div>
     <div class="hud-menu">
+      <button id="menu-toggle" class="hm-toggle" aria-expanded="true" aria-label="ย่อปุ่มเมนู"><span>▲ ย่อ</span></button>
       <button data-open="bag"><img class="ic" src="assets/ui/icons/bag.png" alt=""><span>กระเป๋า</span></button>
       <button data-open="char"><img class="ic" src="assets/ui/icons/char.png" alt=""><span>ตัวละคร</span></button>
       <button data-open="trade"><img class="ic" src="assets/ui/icons/trade.png" alt=""><span>แลกของ</span></button>
       <button data-open="menu"><img class="ic" src="assets/ui/icons/menu.png" alt=""><span>เมนู</span></button>
       <button data-open="options" class="hm-opts"><b class="ic-emo" aria-hidden="true">📊</b><span>ออฟชั่น</span></button>
       <button data-open="drops" class="hm-drops"><b class="ic-emo" aria-hidden="true">📜</b><span>ดรอป</span></button>
+      <button data-open="guide" class="hm-guide"><b class="ic-emo" aria-hidden="true">📖</b><span>คู่มือ</span></button>
     </div>
   </div>
+  <button id="guide-track" class="hidden" aria-label="ภารกิจมือใหม่ แตะเพื่อดูวิธี"></button>
   <div id="toasts"></div>
   <div id="boss-bar" class="hidden"><span id="boss-name"></span><div class="bar boss"><i id="boss-hp"></i><span id="boss-num"></span></div></div>
   <div class="hud-bottom">
@@ -43,6 +46,7 @@
       <button id="btn-potion"><img class="ic" src="assets/ui/icons/potion.png" alt=""><span>ดื่มยา</span></button>
       <button id="btn-sk1" class="skbtn" aria-label="สกิลช่อง 1"><span class="sk-ic">＋</span><span class="sk-name">ว่าง</span></button>
       <button id="btn-sk2" class="skbtn" aria-label="สกิลช่อง 2"><span class="sk-ic">＋</span><span class="sk-name">ว่าง</span></button>
+      <button id="btn-sk3" class="skbtn hidden" aria-label="สกิลช่อง 3"><span class="sk-ic">＋</span><span class="sk-name">ว่าง</span></button>
       <button id="btn-attack" aria-label="โจมตี (กดค้าง)"><img class="ic" src="assets/icons/i0.png" alt=""><span>โจมตี</span></button>
     </div>
   </div>
