@@ -603,5 +603,27 @@
    0.5
   ],
   "loop": false
+ },
+ "max_aura": {
+  "frames": 8,
+  "fps": 12,
+  "w": 184,
+  "h": 256,
+  "origin": [
+   0.538,
+   0.7773
+  ],
+  "loop": true
+ },
+ "max_aura_front": {
+  "frames": 8,
+  "fps": 12,
+  "w": 108,
+  "h": 141,
+  "origin": [
+   0.5741,
+   0.922
+  ],
+  "loop": true
  }
 }

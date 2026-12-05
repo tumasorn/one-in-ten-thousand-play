@@ -172,7 +172,13 @@
     }
    }
   },
-  "atlas": "base/atlas"
+  "atlas": "base/atlas",
+  "legs": {
+   "south": 0.5172,
+   "north": 0.4841,
+   "east": 0.4815,
+   "west": 0.4762
+  }
  },
  "thai": {
   "rot": {
@@ -347,7 +353,13 @@
     }
    }
   },
-  "atlas": "thai/atlas"
+  "atlas": "thai/atlas",
+  "legs": {
+   "south": 0.5061,
+   "north": 0.4856,
+   "east": 0.4947,
+   "west": 0.5052
+  }
  },
  "noble": {
   "rot": {
@@ -522,7 +534,13 @@
     }
    }
   },
-  "atlas": "noble/atlas"
+  "atlas": "noble/atlas",
+  "legs": {
+   "south": 0.505,
+   "north": 0.4961,
+   "east": 0.4913,
+   "west": 0.5008
+  }
  },
  "cat": {
   "rot": {
@@ -697,7 +715,13 @@
     }
    }
   },
-  "atlas": "cat/atlas"
+  "atlas": "cat/atlas",
+  "legs": {
+   "south": 0.5127,
+   "north": 0.4868,
+   "east": 0.5191,
+   "west": 0.4927
+  }
  },
  "base_f": {
   "rot": {
@@ -872,7 +896,13 @@
     }
    }
   },
-  "atlas": "base_f/atlas"
+  "atlas": "base_f/atlas",
+  "legs": {
+   "south": 0.478,
+   "north": 0.5575,
+   "east": 0.4943,
+   "west": 0.4819
+  }
  },
  "cls_knight_m": {
   "rot": {
@@ -1085,7 +1115,13 @@
     }
    }
   },
-  "atlas": "cls_knight_m/atlas"
+  "atlas": "cls_knight_m/atlas",
+  "legs": {
+   "south": 0.473,
+   "north": 0.4754,
+   "east": 0.4975,
+   "west": 0.4987
+  }
  },
  "cls_knight_f": {
   "rot": {
@@ -1298,7 +1334,13 @@
     }
    }
   },
-  "atlas": "cls_knight_f/atlas"
+  "atlas": "cls_knight_f/atlas",
+  "legs": {
+   "south": 0.5241,
+   "north": 0.4668,
+   "east": 0.4428,
+   "west": 0.5208
+  }
  },
  "cls_mage_m": {
   "rot": {
@@ -1511,7 +1553,13 @@
     }
    }
   },
-  "atlas": "cls_mage_m/atlas"
+  "atlas": "cls_mage_m/atlas",
+  "legs": {
+   "south": 0.4811,
+   "north": 0.5412,
+   "east": 0.4774,
+   "west": 0.51
+  }
  },
  "cls_mage_f": {
   "rot": {
@@ -1724,7 +1772,13 @@
     }
    }
   },
-  "atlas": "cls_mage_f/atlas"
+  "atlas": "cls_mage_f/atlas",
+  "legs": {
+   "south": 0.5026,
+   "north": 0.5075,
+   "east": 0.4793,
+   "west": 0.4634
+  }
  },
  "cls_noble_m": {
   "rot": {
@@ -1937,7 +1991,13 @@
     }
    }
   },
-  "atlas": "cls_noble_m/atlas"
+  "atlas": "cls_noble_m/atlas",
+  "legs": {
+   "south": 0.4245,
+   "north": 0.505,
+   "east": 0.4655,
+   "west": 0.5405
+  }
  },
  "cls_noble_f": {
   "rot": {
@@ -2150,7 +2210,13 @@
     }
    }
   },
-  "atlas": "cls_noble_f/atlas"
+  "atlas": "cls_noble_f/atlas",
+  "legs": {
+   "south": 0.4662,
+   "north": 0.5211,
+   "east": 0.4882,
+   "west": 0.5075
+  }
  },
  "cat_f": {
   "rot": {
@@ -2325,7 +2391,13 @@
     }
    }
   },
-  "atlas": "cat_f/atlas"
+  "atlas": "cat_f/atlas",
+  "legs": {
+   "south": 0.5261,
+   "north": 0.4723,
+   "east": 0.4938,
+   "west": 0.5305
+  }
  },
  "thai_f": {
   "rot": {
@@ -2500,7 +2572,13 @@
     }
    }
   },
-  "atlas": "thai_f/atlas"
+  "atlas": "thai_f/atlas",
+  "legs": {
+   "south": 0.5301,
+   "north": 0.4441,
+   "east": 0.4933,
+   "west": 0.5083
+  }
  },
  "noble_f": {
   "rot": {
@@ -2675,7 +2753,13 @@
     }
    }
   },
-  "atlas": "noble_f/atlas"
+  "atlas": "noble_f/atlas",
+  "legs": {
+   "south": 0.4945,
+   "north": 0.4938,
+   "east": 0.4876,
+   "west": 0.4807
+  }
  },
  "retainer": {
   "rot": {
@@ -2774,7 +2858,13 @@
     }
    }
   },
-  "atlas": "retainer/atlas"
+  "atlas": "retainer/atlas",
+  "legs": {
+   "south": 0.4701,
+   "north": 0.5113,
+   "east": 0.4641,
+   "west": 0.485
+  }
  },
  "retainer_archer": {
   "rot": {
@@ -2873,7 +2963,13 @@
     }
    }
   },
-  "atlas": "retainer_archer/atlas"
+  "atlas": "retainer_archer/atlas",
+  "legs": {
+   "south": 0.4834,
+   "north": 0.4869,
+   "east": 0.431,
+   "west": 0.5382
+  }
  },
  "retainer_mage": {
   "rot": {
@@ -2972,7 +3068,13 @@
     }
    }
   },
-  "atlas": "retainer_mage/atlas"
+  "atlas": "retainer_mage/atlas",
+  "legs": {
+   "south": 0.4645,
+   "north": 0.4983,
+   "east": 0.4289,
+   "west": 0.5405
+  }
  },
  "cls_vampire_m": {
   "rot": {
@@ -3185,7 +3287,13 @@
     }
    }
   },
-  "atlas": "cls_vampire_m/atlas"
+  "atlas": "cls_vampire_m/atlas",
+  "legs": {
+   "south": 0.4761,
+   "north": 0.4934,
+   "east": 0.433,
+   "west": 0.5184
+  }
  },
  "cls_vampire_f": {
   "rot": {
@@ -3398,7 +3506,13 @@
     }
    }
   },
-  "atlas": "cls_vampire_f/atlas"
+  "atlas": "cls_vampire_f/atlas",
+  "legs": {
+   "south": 0.4982,
+   "north": 0.5186,
+   "east": 0.4365,
+   "west": 0.5314
+  }
  },
  "cls_martial_m": {
   "rot": {
@@ -3611,7 +3725,13 @@
     }
    }
   },
-  "atlas": "cls_martial_m/atlas"
+  "atlas": "cls_martial_m/atlas",
+  "legs": {
+   "south": 0.4867,
+   "north": 0.4922,
+   "east": 0.4959,
+   "west": 0.4964
+  }
  },
  "cls_martial_f": {
   "rot": {
@@ -3824,7 +3944,13 @@
     }
    }
   },
-  "atlas": "cls_martial_f/atlas"
+  "atlas": "cls_martial_f/atlas",
+  "legs": {
+   "south": 0.4962,
+   "north": 0.4838,
+   "east": 0.5022,
+   "west": 0.4946
+  }
  },
  "cls_bard_m": {
   "rot": {
@@ -4037,7 +4163,13 @@
     }
    }
   },
-  "atlas": "cls_bard_m/atlas"
+  "atlas": "cls_bard_m/atlas",
+  "legs": {
+   "south": 0.4873,
+   "north": 0.4896,
+   "east": 0.4732,
+   "west": 0.502
+  }
  },
  "cls_bard_f": {
   "rot": {
@@ -4250,7 +4382,13 @@
     }
    }
   },
-  "atlas": "cls_bard_f/atlas"
+  "atlas": "cls_bard_f/atlas",
+  "legs": {
+   "south": 0.4949,
+   "north": 0.4802,
+   "east": 0.498,
+   "west": 0.4927
+  }
  },
  "cls_knight2_m": {
   "rot": {
@@ -4463,7 +4601,13 @@
     }
    }
   },
-  "atlas": "cls_knight2_m/atlas"
+  "atlas": "cls_knight2_m/atlas",
+  "legs": {
+   "south": 0.4739,
+   "north": 0.5492,
+   "east": 0.4491,
+   "west": 0.5217
+  }
  },
  "cls_knight2_f": {
   "rot": {
@@ -4676,7 +4820,13 @@
     }
    }
   },
-  "atlas": "cls_knight2_f/atlas"
+  "atlas": "cls_knight2_f/atlas",
+  "legs": {
+   "south": 0.4713,
+   "north": 0.508,
+   "east": 0.4539,
+   "west": 0.5489
+  }
  },
  "cls_mage2_m": {
   "rot": {
@@ -4889,7 +5039,13 @@
     }
    }
   },
-  "atlas": "cls_mage2_m/atlas"
+  "atlas": "cls_mage2_m/atlas",
+  "legs": {
+   "south": 0.5351,
+   "north": 0.5305,
+   "east": 0.4233,
+   "west": 0.5252
+  }
  },
  "cls_mage2_f": {
   "rot": {
@@ -5102,7 +5258,13 @@
     }
    }
   },
-  "atlas": "cls_mage2_f/atlas"
+  "atlas": "cls_mage2_f/atlas",
+  "legs": {
+   "south": 0.4822,
+   "north": 0.4763,
+   "east": 0.4598,
+   "west": 0.5081
+  }
  },
  "cls_noble2_m": {
   "rot": {
@@ -5315,7 +5477,13 @@
     }
    }
   },
-  "atlas": "cls_noble2_m/atlas"
+  "atlas": "cls_noble2_m/atlas",
+  "legs": {
+   "south": 0.5118,
+   "north": 0.4977,
+   "east": 0.4248,
+   "west": 0.5538
+  }
  },
  "cls_noble2_f": {
   "rot": {
@@ -5528,7 +5696,13 @@
     }
    }
   },
-  "atlas": "cls_noble2_f/atlas"
+  "atlas": "cls_noble2_f/atlas",
+  "legs": {
+   "south": 0.5004,
+   "north": 0.5019,
+   "east": 0.4707,
+   "west": 0.4835
+  }
  },
  "cls_vampire2_m": {
   "rot": {
@@ -5741,7 +5915,13 @@
     }
    }
   },
-  "atlas": "cls_vampire2_m/atlas"
+  "atlas": "cls_vampire2_m/atlas",
+  "legs": {
+   "south": 0.4881,
+   "north": 0.4943,
+   "east": 0.4116,
+   "west": 0.561
+  }
  },
  "cls_vampire2_f": {
   "rot": {
@@ -5954,7 +6134,13 @@
     }
    }
   },
-  "atlas": "cls_vampire2_f/atlas"
+  "atlas": "cls_vampire2_f/atlas",
+  "legs": {
+   "south": 0.4897,
+   "north": 0.4959,
+   "east": 0.4718,
+   "west": 0.495
+  }
  },
  "cls_martial2_m": {
   "rot": {
@@ -6167,7 +6353,13 @@
     }
    }
   },
-  "atlas": "cls_martial2_m/atlas"
+  "atlas": "cls_martial2_m/atlas",
+  "legs": {
+   "south": 0.497,
+   "north": 0.4923,
+   "east": 0.4911,
+   "west": 0.4944
+  }
  },
  "cls_martial2_f": {
   "rot": {
@@ -6380,7 +6572,13 @@
     }
    }
   },
-  "atlas": "cls_martial2_f/atlas"
+  "atlas": "cls_martial2_f/atlas",
+  "legs": {
+   "south": 0.5089,
+   "north": 0.4915,
+   "east": 0.4798,
+   "west": 0.5008
+  }
  },
  "cls_bard2_m": {
   "rot": {
@@ -6593,7 +6791,13 @@
     }
    }
   },
-  "atlas": "cls_bard2_m/atlas"
+  "atlas": "cls_bard2_m/atlas",
+  "legs": {
+   "south": 0.5158,
+   "north": 0.4579,
+   "east": 0.4974,
+   "west": 0.4799
+  }
  },
  "cls_bard2_f": {
   "rot": {
@@ -6806,6 +7010,12 @@
     }
    }
   },
-  "atlas": "cls_bard2_f/atlas"
+  "atlas": "cls_bard2_f/atlas",
+  "legs": {
+   "south": 0.5413,
+   "north": 0.4199,
+   "east": 0.4904,
+   "west": 0.5257
+  }
  }
 }
