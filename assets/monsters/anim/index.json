@@ -196,7 +196,7 @@
    0.5,
    0.9375
   ],
-  "facing": "front",
+  "facing": "left",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -272,7 +272,7 @@
    0.5104,
    0.9583
   ],
-  "facing": "front",
+  "facing": "left",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -291,7 +291,7 @@
    0.5,
    0.96
   ],
-  "facing": "front",
+  "facing": "left",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -348,7 +348,7 @@
    0.5,
    0.9655
   ],
-  "facing": "front",
+  "facing": "right",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -424,7 +424,7 @@
    0.5476,
    0.9242
   ],
-  "facing": "front",
+  "facing": "right",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -443,7 +443,7 @@
    0.5,
    0.9655
   ],
-  "facing": "front",
+  "facing": "left",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -481,7 +481,7 @@
    0.5042,
    0.984
   ],
-  "facing": "front",
+  "facing": "left",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -500,7 +500,7 @@
    0.4924,
    0.9697
   ],
-  "facing": "front",
+  "facing": "left",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -609,7 +609,7 @@
    0.4891,
    0.9362
   ],
-  "facing": "front",
+  "facing": "left",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -681,7 +681,7 @@
    0.5104,
    0.9592
   ],
-  "facing": "right",
+  "facing": "left",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -771,7 +771,7 @@
    0.5227,
    0.9556
   ],
-  "facing": "front",
+  "facing": "left",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -879,7 +879,7 @@
    0.5233,
    0.9545
   ],
-  "facing": "front",
+  "facing": "right",
   "fps": {
    "walk": 8,
    "attack": 12,
