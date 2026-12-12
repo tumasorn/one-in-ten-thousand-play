@@ -1,1 +1,0 @@
-import{a,b,c,d,e,f,g,h,i,j,k,l,m}from"./c-LAQWGCGZ.js";import"./c-FS6Q56UG.js";import"./c-3E7A2PVB.js";import"./c-JDZAHORJ.js";export{b as BOARDS,l as ERRORS,a as RANK_API,c as SYNC_MS,k as autoSync,m as errorText,h as join,i as leave,d as rankState,f as statsBody,g as submit,e as takeTitles,j as top};
