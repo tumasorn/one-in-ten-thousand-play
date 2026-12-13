@@ -26,6 +26,7 @@
     </div>
     <div class="hud-menu">
       <button id="menu-toggle" class="hm-toggle" aria-expanded="true" aria-label="ย่อปุ่มเมนู"><span>▲ ย่อ</span></button>
+      <button id="ui-hide" class="hm-hide" aria-label="ซ่อนหน้าจอทั้งหมดและปิดเสียง" title="ซ่อนหน้าจอทั้งหมดและปิดเสียง"><span>🙈</span></button>
       <button data-open="bag"><img class="ic" src="assets/ui/icons/bag.png" alt=""><span>กระเป๋า</span></button>
       <button data-open="char"><img class="ic" src="assets/ui/icons/char.png" alt=""><span>ตัวละคร</span></button>
       <button data-open="trade"><img class="ic" src="assets/ui/icons/trade.png" alt=""><span>แลกของ</span></button>
@@ -39,7 +40,7 @@
   </div>
   <button id="guide-track" class="hidden" aria-label="ภารกิจมือใหม่ แตะเพื่อดูวิธี"></button>
   <div id="toasts"></div>
-  <div id="boss-bar" class="hidden"><span id="boss-name"></span><div class="bar boss"><i id="boss-hp"></i><span id="boss-num"></span></div></div>
+  <div id="boss-bar" class="hidden"><span id="boss-name"></span><i id="boss-line"></i></div>
   <div class="hud-bottom">
     <div id="stick"><div id="stick-knob"></div></div>
     <div class="actions">
@@ -57,6 +58,7 @@
     </div>
   </div>
 </div>
+<button id="ui-show" class="hidden" aria-label="แสดงหน้าจอ"><span>👁</span><span>แสดงหน้าจอ</span></button>
 <div id="banner" class="hidden"></div>
 <div id="modal" class="hidden"><div class="panel"><button class="close" aria-label="ปิด">✕</button><div id="modal-body"></div></div></div>
 <div id="loading"><div class="ld-card"><div class="ld-title">หนึ่งในหมื่น</div><div class="ld-sub">ONE IN TEN THOUSAND</div><div class="ld-bar"><i id="load-bar"></i></div><div class="ld-pct">กำลังโหลด… <span id="load-pct"></span></div><div class="ld-tip" id="load-tip"></div><div class="ld-ver" id="load-ver"></div></div></div>
