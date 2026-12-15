@@ -1,0 +1,156 @@
+{
+ "name": "tower",
+ "tile": 32,
+ "width": 40,
+ "height": 36,
+ "pixelWidth": 1280,
+ "pixelHeight": 1152,
+ "chunks": [
+  {
+   "x": 0,
+   "y": 0,
+   "file": "ground_0_0.png"
+  },
+  {
+   "x": 1024,
+   "y": 0,
+   "file": "ground_1_0.png"
+  },
+  {
+   "x": 0,
+   "y": 1024,
+   "file": "ground_0_1.png"
+  },
+  {
+   "x": 1024,
+   "y": 1024,
+   "file": "ground_1_1.png"
+  }
+ ],
+ "objectTypes": {
+  "brazier": {
+   "file": "objects/brazier.png",
+   "w": 51,
+   "h": 77,
+   "block": [
+    24,
+    12
+   ]
+  },
+  "pillar": {
+   "file": "objects/pillar.png",
+   "w": 58,
+   "h": 115,
+   "block": [
+    26,
+    14
+   ]
+  }
+ },
+ "objects": [
+  {
+   "type": "brazier",
+   "x": 368,
+   "y": 320
+  },
+  {
+   "type": "pillar",
+   "x": 944,
+   "y": 320
+  },
+  {
+   "type": "pillar",
+   "x": 272,
+   "y": 512
+  },
+  {
+   "type": "brazier",
+   "x": 1040,
+   "y": 512
+  },
+  {
+   "type": "pillar",
+   "x": 1040,
+   "y": 704
+  },
+  {
+   "type": "brazier",
+   "x": 272,
+   "y": 704
+  },
+  {
+   "type": "brazier",
+   "x": 944,
+   "y": 896
+  },
+  {
+   "type": "pillar",
+   "x": 368,
+   "y": 896
+  }
+ ],
+ "blockedTerrains": [
+  "void"
+ ],
+ "grid": [
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaabbbbbbbbbbbaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaabbbbbbbbbbbbbbbaaaaaaaaaaaa",
+  "aaaaaaaaaaaabbbbbbbbbbbbbbbbbbaaaaaaaaaa",
+  "aaaaaaaaaaabbbbbbbbbbbbbbbbbbbaaaaaaaaaa",
+  "aaaaaaaaaabbbbbbbbbbbbbbbbbbbbbaaaaaaaaa",
+  "aaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbaaaaaaaa",
+  "aaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaa",
+  "aaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaa",
+  "aaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaa",
+  "aaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbaaaaaaaa",
+  "aaaaaaaaaabbbbbbbbbbbbbbbbbbbbbaaaaaaaaa",
+  "aaaaaaaaaaabbbbbbbbbbbbbbbbbbbaaaaaaaaaa",
+  "aaaaaaaaaaabbbbbbbbbbbbbbbbbbaaaaaaaaaaa",
+  "aaaaaaaaaaaaabbbbbbbbbbbbbbbaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaabbbbbbbbbbbaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+ ],
+ "legend": {
+  "a": "void",
+  "b": "floor"
+ },
+ "markers": {
+  "spawn": [
+   20,
+   32
+  ],
+  "exit": [
+   20,
+   34
+  ],
+  "stairs": [
+   20,
+   2
+  ],
+  "centre": [
+   20,
+   18
+  ],
+  "packs": []
+ }
+}

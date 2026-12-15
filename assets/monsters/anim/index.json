@@ -998,5 +998,476 @@
    "death": 9,
    "walk": 9
   }
+ },
+ "clockrat": {
+  "w": 49,
+  "h": 51,
+  "anchor": [
+   0.5,
+   0.9412
+  ],
+  "facing": "left",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6,
+   "death": 8
+  }
+ },
+ "cursebook": {
+  "w": 42,
+  "h": 41,
+  "anchor": [
+   0.5,
+   0.9512
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6,
+   "death": 8
+  }
+ },
+ "gargoyle": {
+  "w": 48,
+  "h": 46,
+  "anchor": [
+   0.5,
+   0.9348
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6,
+   "death": 8
+  }
+ },
+ "ironknight": {
+  "w": 48,
+  "h": 51,
+  "anchor": [
+   0.5417,
+   0.9412
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6,
+   "death": 8
+  }
+ },
+ "lanternimp": {
+  "w": 44,
+  "h": 49,
+  "anchor": [
+   0.5114,
+   0.9592
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6,
+   "death": 8
+  }
+ },
+ "runegolem": {
+  "w": 52,
+  "h": 51,
+  "anchor": [
+   0.5096,
+   0.9608
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6,
+   "death": 8
+  }
+ },
+ "shadowsoldier": {
+  "w": 48,
+  "h": 50,
+  "anchor": [
+   0.4792,
+   0.96
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6,
+   "death": 8
+  }
+ },
+ "winddoll": {
+  "w": 36,
+  "h": 49,
+  "anchor": [
+   0.5556,
+   0.9592
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "attack": 6,
+   "death": 8
+  }
+ },
+ "clockgolem": {
+  "w": 104,
+  "h": 83,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  },
+  "atlas": "boss_atlas"
+ },
+ "crystalgar": {
+  "w": 85,
+  "h": 87,
+  "anchor": [
+   0.5,
+   0.9655
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "lichkeeper": {
+  "w": 81,
+  "h": 86,
+  "anchor": [
+   0.5,
+   0.9651
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8
+  }
+ },
+ "warden": {
+  "w": 86,
+  "h": 83,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "chaingiant": {
+  "w": 86,
+  "h": 82,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "fallenangel": {
+  "w": 82,
+  "h": 84,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "hourglass": {
+  "w": 84,
+  "h": 82,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "icequeen": {
+  "w": 78,
+  "h": 84,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "meteordemon": {
+  "w": 88,
+  "h": 84,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "shadowblade": {
+  "w": 108,
+  "h": 81,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "slatedrake": {
+  "w": 88,
+  "h": 83,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "spiderking": {
+  "w": 94,
+  "h": 89,
+  "anchor": [
+   0.5,
+   0.9101
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "stormwraith": {
+  "w": 90,
+  "h": 80,
+  "anchor": [
+   0.5,
+   0.9875
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
+ },
+ "sunking": {
+  "w": 86,
+  "h": 84,
+  "anchor": [
+   0.5,
+   1.0
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 8,
+   "walk_e": 8,
+   "attack_e": 8,
+   "walk_n": 8,
+   "attack_n": 8
+  },
+  "atlas": "boss_atlas",
+  "dirs": true
  }
 }
