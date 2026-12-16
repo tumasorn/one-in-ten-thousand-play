@@ -1,29 +1,34 @@
 {
  "boar": {
-  "w": 48,
-  "h": 50,
+  "w": 54,
+  "h": 53,
   "anchor": [
    0.5,
-   0.96
+   0.9057
   ],
-  "facing": "left",
+  "facing": "front",
   "fps": {
    "walk": 8,
    "attack": 12,
    "death": 10
   },
   "anims": {
-   "walk": 6,
-   "attack": 7,
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
    "death": 9
-  }
+  },
+  "dirs": true
  },
  "butterfly": {
-  "w": 46,
-  "h": 44,
+  "w": 58,
+  "h": 49,
   "anchor": [
    0.5,
-   0.9545
+   0.8776
   ],
   "facing": "front",
   "fps": {
@@ -33,18 +38,47 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
    "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
    "death": 9
-  }
+  },
+  "dirs": true
  },
  "cat": {
   "w": 46,
-  "h": 47,
+  "h": 50,
   "anchor": [
-   0.4891,
-   0.9362
+   0.5,
+   0.9
   ],
-  "facing": "left",
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "frog": {
+  "w": 48,
+  "h": 51,
+  "anchor": [
+   0.5,
+   0.9608
+  ],
+  "facing": "front",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -52,12 +86,17 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
    "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
    "death": 9
-  }
+  },
+  "dirs": true
  },
- "frog": {
-  "w": 48,
+ "mushroom": {
+  "w": 50,
   "h": 43,
   "anchor": [
    0.5,
@@ -71,35 +110,21 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
    "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
    "death": 9
-  }
- },
- "mushroom": {
-  "w": 44,
-  "h": 44,
-  "anchor": [
-   0.5227,
-   0.9545
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
   },
-  "anims": {
-   "walk": 6,
-   "attack": 7,
-   "death": 9
-  }
+  "dirs": true
  },
  "slime": {
-  "w": 44,
-  "h": 47,
+  "w": 62,
+  "h": 60,
   "anchor": [
-   0.5114,
-   0.9574
+   0.5,
+   0.9167
   ],
   "facing": "front",
   "fps": {
@@ -109,12 +134,17 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
    "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
    "death": 9
-  }
+  },
+  "dirs": true
  },
  "treant": {
-  "w": 128,
+  "w": 130,
   "h": 128,
   "anchor": [
    0.5,
@@ -128,35 +158,22 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
    "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
    "death": 9
-  }
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
  },
  "wolf": {
-  "w": 49,
-  "h": 52,
+  "w": 48,
+  "h": 53,
   "anchor": [
-   0.4898,
-   0.9615
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 7,
-   "death": 9
-  }
- },
- "crab": {
-  "w": 47,
-  "h": 49,
-  "anchor": [
-   0.4894,
-   0.9592
+   0.5,
+   0.9057
   ],
   "facing": "front",
   "fps": {
@@ -165,51 +182,18 @@
    "death": 10
   },
   "anims": {
-   "walk": 6,
-   "attack": 7,
-   "death": 9
-  }
- },
- "croc": {
-  "w": 48,
-  "h": 45,
-  "anchor": [
-   0.5,
-   0.9556
-  ],
-  "facing": "left",
-  "fps": {
    "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 7,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
    "death": 9
-  }
- },
- "eel": {
-  "w": 47,
-  "h": 48,
-  "anchor": [
-   0.5,
-   0.9375
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
   },
-  "anims": {
-   "walk": 6,
-   "attack": 7,
-   "death": 9
-  }
+  "dirs": true
  },
- "gull": {
-  "w": 49,
+ "crab": {
+  "w": 52,
   "h": 48,
   "anchor": [
    0.5,
@@ -223,15 +207,68 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
    "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
    "death": 9
-  }
+  },
+  "dirs": true
  },
- "kraken": {
-  "w": 121,
-  "h": 115,
+ "croc": {
+  "w": 48,
+  "h": 48,
   "anchor": [
-   0.4959,
+   0.5,
+   0.8958
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "eel": {
+  "w": 70,
+  "h": 60,
+  "anchor": [
+   0.5,
+   0.7833
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "gull": {
+  "w": 62,
+  "h": 46,
+  "anchor": [
+   0.5,
    0.9565
   ],
   "facing": "front",
@@ -242,16 +279,21 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
    "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
    "death": 9
-  }
+  },
+  "dirs": true
  },
- "lantern": {
-  "w": 44,
-  "h": 43,
+ "kraken": {
+  "w": 126,
+  "h": 118,
   "anchor": [
    0.5,
-   0.9535
+   0.9576
   ],
   "facing": "front",
   "fps": {
@@ -261,18 +303,24 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
    "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
    "death": 9
-  }
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
  },
- "seasnake": {
+ "lantern": {
   "w": 48,
-  "h": 48,
+  "h": 42,
   "anchor": [
-   0.5104,
-   0.9583
+   0.5,
+   0.9524
   ],
-  "facing": "left",
+  "facing": "front",
   "fps": {
    "walk": 8,
    "attack": 12,
@@ -280,750 +328,69 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 4,
+   "walk_n": 4,
    "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
    "death": 9
-  }
+  },
+  "dirs": true
+ },
+ "seasnake": {
+  "w": 52,
+  "h": 49,
+  "anchor": [
+   0.5,
+   0.9592
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
  },
  "turtle": {
   "w": 46,
-  "h": 50,
-  "anchor": [
-   0.5,
-   0.96
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 7,
-   "death": 9
-  }
- },
- "bat": {
-  "w": 68,
-  "h": 60,
-  "anchor": [
-   0.5,
-   0.7167
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "death": 9,
-   "attack": 7
-  }
- },
- "batking": {
-  "w": 126,
-  "h": 112,
-  "anchor": [
-   0.5,
-   0.9018
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "death": 9,
-   "attack": 7
-  }
- },
- "beetle": {
-  "w": 61,
-  "h": 58,
-  "anchor": [
-   0.5,
-   0.9655
-  ],
-  "facing": "right",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "death": 9,
-   "attack": 7
-  }
- },
- "camel": {
-  "w": 67,
-  "h": 68,
-  "anchor": [
-   0.5075,
-   0.9412
-  ],
-  "facing": "right",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "attack": 7,
-   "death": 9,
-   "walk": 6
-  }
- },
- "jackal": {
-  "w": 60,
-  "h": 57,
-  "anchor": [
-   0.5083,
-   0.9649
-  ],
-  "facing": "right",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 7,
-   "death": 9
-  }
- },
- "lizard": {
-  "w": 62,
-  "h": 47,
-  "anchor": [
-   0.4919,
-   0.9362
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 7,
-   "death": 9
-  }
- },
- "mummy": {
-  "w": 63,
-  "h": 66,
-  "anchor": [
-   0.5476,
-   0.9242
-  ],
-  "facing": "right",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 7,
-   "death": 9
-  }
- },
- "sandsnake": {
-  "w": 52,
-  "h": 58,
-  "anchor": [
-   0.5,
-   0.9655
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "death": 9,
-   "attack": 7
-  }
- },
- "sandspirit": {
-  "w": 56,
-  "h": 63,
-  "anchor": [
-   0.5179,
-   0.9365
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "attack": 7,
-   "walk": 6,
-   "death": 9
-  }
- },
- "sandworm": {
-  "w": 118,
-  "h": 125,
-  "anchor": [
-   0.5042,
-   0.984
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "attack": 7,
-   "walk": 6,
-   "death": 9
-  }
- },
- "scorpion": {
-  "w": 66,
-  "h": 66,
-  "anchor": [
-   0.4924,
-   0.9697
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 7,
-   "death": 9
-  }
- },
- "asura": {
-  "w": 86,
-  "h": 85,
-  "anchor": [
-   0.5116,
-   0.9765
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "calf": {
-  "w": 47,
-  "h": 45,
-  "anchor": [
-   0.5,
-   0.9333
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "chick": {
-  "w": 48,
-  "h": 44,
-  "anchor": [
-   0.5104,
-   0.9545
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "crocwhelp": {
-  "w": 46,
-  "h": 42,
-  "anchor": [
-   0.5,
-   0.9524
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "demonfish": {
-  "w": 44,
-  "h": 42,
-  "anchor": [
-   0.5114,
-   0.881
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "firecub": {
-  "w": 46,
-  "h": 47,
-  "anchor": [
-   0.4891,
-   0.9362
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "firelion": {
-  "w": 66,
-  "h": 88,
-  "anchor": [
-   0.5152,
-   0.9659
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "ghost": {
-  "w": 40,
-  "h": 35,
-  "anchor": [
-   0.5,
-   0.9143
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "hera": {
-  "w": 84,
-  "h": 83,
-  "anchor": [
-   0.5179,
-   0.9759
-  ],
-  "facing": "right",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "karawek": {
-  "w": 48,
-  "h": 49,
-  "anchor": [
-   0.5104,
-   0.9592
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "kinnaree": {
-  "w": 83,
-  "h": 83,
-  "anchor": [
-   0.5,
-   0.9759
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "kotchasi": {
-  "w": 77,
-  "h": 85,
-  "anchor": [
-   0.539,
-   0.9765
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "kumbhan": {
-  "w": 76,
-  "h": 85,
-  "anchor": [
-   0.4671,
-   0.9765
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "makara": {
-  "w": 84,
-  "h": 83,
-  "anchor": [
-   0.4881,
-   0.9639
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "monkey": {
-  "w": 44,
-  "h": 45,
-  "anchor": [
-   0.5227,
-   0.9556
-  ],
-  "facing": "left",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "monkeyking": {
-  "w": 81,
-  "h": 85,
-  "anchor": [
-   0.5679,
-   0.9765
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "nagahatch": {
-  "w": 38,
-  "h": 44,
-  "anchor": [
-   0.5,
-   0.9545
-  ],
-  "facing": "right",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "nagaking": {
-  "w": 85,
-  "h": 85,
-  "anchor": [
-   0.5059,
-   0.9765
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "nagawraith": {
-  "w": 85,
-  "h": 83,
-  "anchor": [
-   0.5353,
-   0.9759
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "rollrock": {
-  "w": 46,
-  "h": 44,
-  "anchor": [
-   0.5,
-   0.9318
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "shadowsnake": {
-  "w": 43,
-  "h": 44,
-  "anchor": [
-   0.5233,
-   0.9545
-  ],
-  "facing": "right",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "stoneguard": {
-  "w": 85,
-  "h": 86,
-  "anchor": [
-   0.5059,
-   0.9767
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "stormcloud": {
-  "w": 43,
-  "h": 43,
-  "anchor": [
-   0.5,
-   0.9535
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "thunderbird": {
-  "w": 85,
-  "h": 87,
-  "anchor": [
-   0.5,
-   0.9655
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "vayu": {
-  "w": 77,
-  "h": 84,
-  "anchor": [
-   0.5065,
-   0.9524
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 8,
-   "attack": 8
-  }
- },
- "yakimp": {
-  "w": 45,
-  "h": 45,
-  "anchor": [
-   0.5778,
-   0.9556
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6
-  }
- },
- "yama": {
-  "w": 128,
-  "h": 125,
-  "anchor": [
-   0.5,
-   0.984
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "attack": 9,
-   "death": 9,
-   "walk": 9
-  }
- },
- "clockrat": {
-  "w": 49,
   "h": 51,
   "anchor": [
    0.5,
-   0.9412
+   0.9216
   ],
-  "facing": "left",
+  "facing": "front",
   "fps": {
    "walk": 8,
    "attack": 12,
    "death": 10
   },
   "anims": {
-   "walk": 6,
-   "attack": 6,
-   "death": 8
-  }
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
  },
- "cursebook": {
-  "w": 42,
-  "h": 41,
+ "bat": {
+  "w": 68,
+  "h": 66,
   "anchor": [
    0.5,
-   0.9512
+   0.7576
   ],
   "facing": "front",
   "fps": {
@@ -1033,12 +400,283 @@
   },
   "anims": {
    "walk": 6,
-   "attack": 6,
-   "death": 8
-  }
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
  },
- "gargoyle": {
-  "w": 48,
+ "batking": {
+  "w": 132,
+  "h": 129,
+  "anchor": [
+   0.5,
+   0.907
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "beetle": {
+  "w": 60,
+  "h": 57,
+  "anchor": [
+   0.5,
+   0.9474
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "camel": {
+  "w": 68,
+  "h": 75,
+  "anchor": [
+   0.5,
+   0.8933
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "jackal": {
+  "w": 60,
+  "h": 55,
+  "anchor": [
+   0.5,
+   0.9636
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "lizard": {
+  "w": 68,
+  "h": 56,
+  "anchor": [
+   0.5,
+   0.7679
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 4,
+   "walk_e": 6,
+   "walk_n": 4,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "mummy": {
+  "w": 68,
+  "h": 64,
+  "anchor": [
+   0.5,
+   0.9219
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 7,
+   "walk_e": 6,
+   "walk_n": 7,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "sandsnake": {
+  "w": 52,
+  "h": 59,
+  "anchor": [
+   0.5,
+   0.9661
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "sandspirit": {
+  "w": 58,
+  "h": 66,
+  "anchor": [
+   0.5,
+   0.8636
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 7,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "sandworm": {
+  "w": 120,
+  "h": 124,
+  "anchor": [
+   0.5,
+   0.9839
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "scorpion": {
+  "w": 66,
+  "h": 65,
+  "anchor": [
+   0.5,
+   0.9692
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 7,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true
+ },
+ "asura": {
+  "w": 90,
+  "h": 87,
+  "anchor": [
+   0.5,
+   0.977
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "calf": {
+  "w": 52,
   "h": 46,
   "anchor": [
    0.5,
@@ -1051,16 +689,20 @@
    "death": 10
   },
   "anims": {
-   "walk": 6,
-   "attack": 6,
-   "death": 8
-  }
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 6,
+   "attack_n": 8
+  },
+  "dirs": true
  },
- "ironknight": {
-  "w": 48,
+ "chick": {
+  "w": 50,
   "h": 51,
   "anchor": [
-   0.5417,
+   0.5,
    0.9412
   ],
   "facing": "front",
@@ -1071,92 +713,20 @@
   },
   "anims": {
    "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
    "attack": 6,
-   "death": 8
-  }
- },
- "lanternimp": {
-  "w": 44,
-  "h": 49,
-  "anchor": [
-   0.5114,
-   0.9592
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
+   "attack_e": 8,
+   "attack_n": 8
   },
-  "anims": {
-   "walk": 6,
-   "attack": 6,
-   "death": 8
-  }
+  "dirs": true
  },
- "runegolem": {
-  "w": 52,
-  "h": 51,
-  "anchor": [
-   0.5096,
-   0.9608
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6,
-   "death": 8
-  }
- },
- "shadowsoldier": {
+ "crocwhelp": {
   "w": 48,
-  "h": 50,
-  "anchor": [
-   0.4792,
-   0.96
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6,
-   "death": 8
-  }
- },
- "winddoll": {
-  "w": 36,
-  "h": 49,
-  "anchor": [
-   0.5556,
-   0.9592
-  ],
-  "facing": "front",
-  "fps": {
-   "walk": 8,
-   "attack": 12,
-   "death": 10
-  },
-  "anims": {
-   "walk": 6,
-   "attack": 6,
-   "death": 8
-  }
- },
- "clockgolem": {
-  "w": 104,
-  "h": 83,
+  "h": 41,
   "anchor": [
    0.5,
-   1.0
+   0.9512
   ],
   "facing": "front",
   "fps": {
@@ -1166,16 +736,20 @@
   },
   "anims": {
    "walk": 8,
-   "attack": 8
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 6,
+   "attack_n": 8
   },
-  "atlas": "boss_atlas"
+  "dirs": true
  },
- "crystalgar": {
-  "w": 85,
-  "h": 87,
+ "demonfish": {
+  "w": 44,
+  "h": 44,
   "anchor": [
    0.5,
-   0.9655
+   0.9091
   ],
   "facing": "front",
   "fps": {
@@ -1185,11 +759,39 @@
   },
   "anims": {
    "walk": 8,
-   "attack": 8
-  }
+   "walk_e": 6,
+   "walk_n": 4,
+   "attack": 8,
+   "attack_e": 6,
+   "attack_n": 8
+  },
+  "dirs": true
  },
- "lichkeeper": {
-  "w": 81,
+ "firecub": {
+  "w": 56,
+  "h": 47,
+  "anchor": [
+   0.5,
+   0.9574
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 6,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "firelion": {
+  "w": 100,
   "h": 86,
   "anchor": [
    0.5,
@@ -1203,8 +805,749 @@
   },
   "anims": {
    "walk": 8,
-   "attack": 8
-  }
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "ghost": {
+  "w": 40,
+  "h": 41,
+  "anchor": [
+   0.5,
+   0.878
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "hera": {
+  "w": 90,
+  "h": 84,
+  "anchor": [
+   0.5,
+   0.9643
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "karawek": {
+  "w": 52,
+  "h": 51,
+  "anchor": [
+   0.5,
+   0.9608
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 4,
+   "attack": 8,
+   "attack_e": 6,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "kinnaree": {
+  "w": 100,
+  "h": 88,
+  "anchor": [
+   0.5,
+   0.9659
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "kotchasi": {
+  "w": 98,
+  "h": 85,
+  "anchor": [
+   0.5,
+   0.9647
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "kumbhan": {
+  "w": 98,
+  "h": 89,
+  "anchor": [
+   0.5,
+   0.9213
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 6,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "makara": {
+  "w": 106,
+  "h": 83,
+  "anchor": [
+   0.5,
+   0.9759
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 4,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "monkey": {
+  "w": 44,
+  "h": 51,
+  "anchor": [
+   0.5,
+   0.9412
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 6,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "monkeyking": {
+  "w": 90,
+  "h": 85,
+  "anchor": [
+   0.5,
+   0.9647
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "nagahatch": {
+  "w": 52,
+  "h": 49,
+  "anchor": [
+   0.5,
+   0.9592
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 6,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "nagaking": {
+  "w": 96,
+  "h": 87,
+  "anchor": [
+   0.5,
+   0.9655
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "nagawraith": {
+  "w": 90,
+  "h": 81,
+  "anchor": [
+   0.5,
+   0.9753
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "rollrock": {
+  "w": 52,
+  "h": 57,
+  "anchor": [
+   0.5,
+   0.8947
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "shadowsnake": {
+  "w": 46,
+  "h": 45,
+  "anchor": [
+   0.5,
+   0.9556
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 6,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "stoneguard": {
+  "w": 96,
+  "h": 88,
+  "anchor": [
+   0.5,
+   0.9773
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "stormcloud": {
+  "w": 52,
+  "h": 49,
+  "anchor": [
+   0.5,
+   0.898
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 4,
+   "walk_n": 4,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "thunderbird": {
+  "w": 100,
+  "h": 88,
+  "anchor": [
+   0.5,
+   0.9659
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "vayu": {
+  "w": 80,
+  "h": 83,
+  "anchor": [
+   0.5,
+   0.9639
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "yakimp": {
+  "w": 52,
+  "h": 44,
+  "anchor": [
+   0.5,
+   0.9545
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true
+ },
+ "yama": {
+  "w": 134,
+  "h": 126,
+  "anchor": [
+   0.5,
+   0.9841
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 9,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 9,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 9
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "clockrat": {
+  "w": 64,
+  "h": 50,
+  "anchor": [
+   0.5,
+   0.94
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 6,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 6,
+   "attack_n": 8,
+   "death": 8
+  },
+  "dirs": true
+ },
+ "cursebook": {
+  "w": 48,
+  "h": 42,
+  "anchor": [
+   0.5,
+   0.9286
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 4,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 8
+  },
+  "dirs": true
+ },
+ "gargoyle": {
+  "w": 56,
+  "h": 46,
+  "anchor": [
+   0.5,
+   0.913
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 8
+  },
+  "dirs": true
+ },
+ "ironknight": {
+  "w": 52,
+  "h": 49,
+  "anchor": [
+   0.5,
+   0.9592
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 8
+  },
+  "dirs": true
+ },
+ "lanternimp": {
+  "w": 48,
+  "h": 49,
+  "anchor": [
+   0.5,
+   0.9388
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 8
+  },
+  "dirs": true
+ },
+ "runegolem": {
+  "w": 58,
+  "h": 51,
+  "anchor": [
+   0.5,
+   0.9608
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 8
+  },
+  "dirs": true
+ },
+ "shadowsoldier": {
+  "w": 60,
+  "h": 53,
+  "anchor": [
+   0.5,
+   0.9623
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 6,
+   "walk_n": 6,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 8
+  },
+  "dirs": true
+ },
+ "winddoll": {
+  "w": 42,
+  "h": 48,
+  "anchor": [
+   0.5,
+   0.9583
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 6,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 6,
+   "attack_e": 8,
+   "attack_n": 8,
+   "death": 8
+  },
+  "dirs": true
+ },
+ "clockgolem": {
+  "w": 106,
+  "h": 87,
+  "anchor": [
+   0.5,
+   0.977
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "crystalgar": {
+  "w": 100,
+  "h": 87,
+  "anchor": [
+   0.5,
+   0.954
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
+ },
+ "lichkeeper": {
+  "w": 92,
+  "h": 85,
+  "anchor": [
+   0.5,
+   0.9529
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12,
+   "death": 10
+  },
+  "anims": {
+   "walk": 8,
+   "walk_e": 8,
+   "walk_n": 8,
+   "attack": 8,
+   "attack_e": 8,
+   "attack_n": 8
+  },
+  "dirs": true,
+  "atlas": "mon_atlas2"
  },
  "warden": {
   "w": 86,
