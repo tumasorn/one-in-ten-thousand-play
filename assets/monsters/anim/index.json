@@ -2060,5 +2060,65 @@
   "atlas": "boss_atlas",
   "dirs": true,
   "stride": 49
+ },
+ "wb_garuda": {
+  "w": 128,
+  "h": 128,
+  "anchor": [
+   0.5,
+   0.9844
+  ],
+  "facing": "front",
+  "atlas": "wb_atlas",
+  "fps": {
+   "walk": 6,
+   "idle": 6,
+   "attack": 10
+  },
+  "anims": {
+   "idle": 8,
+   "attack": 8,
+   "walk": 8
+  }
+ },
+ "wb_rahu": {
+  "w": 128,
+  "h": 128,
+  "anchor": [
+   0.5,
+   0.9531
+  ],
+  "facing": "front",
+  "atlas": "wb_atlas",
+  "fps": {
+   "walk": 6,
+   "idle": 6,
+   "attack": 10
+  },
+  "anims": {
+   "idle": 8,
+   "attack": 8,
+   "walk": 8
+  }
+ },
+ "wb_kumbha": {
+  "w": 128,
+  "h": 128,
+  "anchor": [
+   0.5,
+   0.9844
+  ],
+  "facing": "front",
+  "atlas": "wb_atlas",
+  "fps": {
+   "walk": 6,
+   "idle": 6,
+   "attack": 10
+  },
+  "anims": {
+   "idle": 8,
+   "attack": 8,
+   "walk": 8
+  }
  }
 }
