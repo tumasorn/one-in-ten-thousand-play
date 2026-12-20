@@ -944,5 +944,93 @@
    0.7757
   ],
   "loop": true
+ },
+ "oo_phoenix": {
+  "frames": 40,
+  "fps": 14.08,
+  "w": 155,
+  "h": 241,
+  "origin": [
+   0.4903,
+   0.4398
+  ],
+  "loop": false
+ },
+ "oo_seal": {
+  "frames": 14,
+  "fps": 10.0,
+  "w": 127,
+  "h": 91,
+  "origin": [
+   0.3622,
+   0.3736
+  ],
+  "loop": false
+ },
+ "oo_seal_ready": {
+  "frames": 16,
+  "fps": 10.0,
+  "w": 60,
+  "h": 31,
+  "origin": [
+   0.5,
+   0.5484
+  ],
+  "loop": true
+ },
+ "oo_revive_ready": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 51,
+  "h": 67,
+  "origin": [
+   0.4706,
+   0.8955
+  ],
+  "loop": true
+ },
+ "oo_rewind": {
+  "frames": 23,
+  "fps": 12.05,
+  "w": 71,
+  "h": 68,
+  "origin": [
+   0.493,
+   0.5
+  ],
+  "loop": false
+ },
+ "oo_lucky": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 45,
+  "h": 24,
+  "origin": [
+   0.4889,
+   0.6667
+  ],
+  "loop": true
+ },
+ "oo_spirit": {
+  "frames": 24,
+  "fps": 10.0,
+  "w": 23,
+  "h": 31,
+  "origin": [
+   0.4783,
+   0.7419
+  ],
+  "loop": true
+ },
+ "oo_king": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 48,
+  "h": 75,
+  "origin": [
+   0.4792,
+   0.4933
+  ],
+  "loop": true
  }
 }
