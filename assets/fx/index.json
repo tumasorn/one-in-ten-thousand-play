@@ -1032,5 +1032,38 @@
    0.4933
   ],
   "loop": true
+ },
+ "so_twin": {
+  "frames": 12,
+  "fps": 15.87,
+  "w": 58,
+  "h": 67,
+  "origin": [
+   0.5,
+   0.3881
+  ],
+  "loop": false
+ },
+ "so_crush": {
+  "frames": 8,
+  "fps": 15.87,
+  "w": 73,
+  "h": 69,
+  "origin": [
+   0.5753,
+   0.4348
+  ],
+  "loop": false
+ },
+ "so_wide": {
+  "frames": 7,
+  "fps": 14.08,
+  "w": 180,
+  "h": 74,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": false
  }
 }
