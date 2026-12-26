@@ -2120,5 +2120,25 @@
    "attack": 8,
    "walk": 8
   }
+ },
+ "robot": {
+  "w": 64,
+  "h": 64,
+  "anchor": [
+   0.5,
+   0.9844
+  ],
+  "facing": "right",
+  "atlas": "robot_atlas",
+  "fps": {
+   "walk": 9,
+   "attack": 12,
+   "death": 9
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 9,
+   "death": 11
+  }
  }
 }
