@@ -28,21 +28,188 @@
   }
  ],
  "objectTypes": {
+  "thai_house": {
+   "file": "objects/thai_house.png",
+   "w": 114,
+   "h": 150,
+   "block": [
+    150,
+    50
+   ],
+   "scale": 1.5
+  },
   "frangipani": {
    "file": "objects/frangipani.png",
-   "w": 64,
-   "h": 64,
+   "w": 111,
+   "h": 112,
    "block": [
-    16,
-    10
-   ]
+    22,
+    12
+   ],
+   "scale": 1.3
   },
   "palm": {
    "file": "objects/palm.png",
-   "w": 80,
-   "h": 104,
+   "w": 102,
+   "h": 112,
    "block": [
     16,
+    10
+   ],
+   "scale": 1.25
+  },
+  "stall_rainbow": {
+   "file": "objects/stall_rainbow.png",
+   "w": 73,
+   "h": 79,
+   "block": [
+    62,
+    22
+   ],
+   "scale": 1.25
+  },
+  "stall_blue": {
+   "file": "objects/stall_blue.png",
+   "w": 75,
+   "h": 79,
+   "block": [
+    62,
+    22
+   ],
+   "scale": 1.25
+  },
+  "stall_orange": {
+   "file": "objects/stall_orange.png",
+   "w": 73,
+   "h": 78,
+   "block": [
+    62,
+    22
+   ],
+   "scale": 1.25
+  },
+  "stall_green": {
+   "file": "objects/stall_green.png",
+   "w": 78,
+   "h": 79,
+   "block": [
+    62,
+    22
+   ],
+   "scale": 1.25
+  },
+  "stall_purple": {
+   "file": "objects/stall_purple.png",
+   "w": 73,
+   "h": 75,
+   "block": [
+    62,
+    22
+   ],
+   "scale": 1.25
+  },
+  "stall_red": {
+   "file": "objects/stall_red.png",
+   "w": 73,
+   "h": 79,
+   "block": [
+    62,
+    22
+   ],
+   "scale": 1.25
+  },
+  "banner_purple": {
+   "file": "objects/banner_purple.png",
+   "w": 51,
+   "h": 78,
+   "block": null,
+   "scale": 1.35
+  },
+  "banner_yellow": {
+   "file": "objects/banner_yellow.png",
+   "w": 51,
+   "h": 78,
+   "block": null,
+   "scale": 1.35
+  },
+  "banner_green": {
+   "file": "objects/banner_green.png",
+   "w": 51,
+   "h": 79,
+   "block": null,
+   "scale": 1.35
+  },
+  "lamp": {
+   "file": "objects/lamp.png",
+   "w": 43,
+   "h": 77,
+   "block": [
+    10,
+    8
+   ],
+   "scale": 1.2
+  },
+  "fence": {
+   "file": "objects/fence.png",
+   "w": 79,
+   "h": 35,
+   "block": [
+    66,
+    8
+   ]
+  },
+  "bench": {
+   "file": "objects/bench.png",
+   "w": 58,
+   "h": 50,
+   "block": [
+    52,
+    12
+   ]
+  },
+  "barrels": {
+   "file": "objects/barrels.png",
+   "w": 51,
+   "h": 42,
+   "block": [
+    44,
+    14
+   ]
+  },
+  "jars": {
+   "file": "objects/jars.png",
+   "w": 58,
+   "h": 46,
+   "block": [
+    50,
+    14
+   ]
+  },
+  "banana": {
+   "file": "objects/banana.png",
+   "w": 70,
+   "h": 80,
+   "block": [
+    14,
+    10
+   ],
+   "scale": 1.15
+  },
+  "table": {
+   "file": "objects/table.png",
+   "w": 74,
+   "h": 60,
+   "block": [
+    56,
+    16
+   ]
+  },
+  "bush": {
+   "file": "objects/bush.png",
+   "w": 64,
+   "h": 64,
+   "block": [
+    30,
     10
    ]
   },
@@ -60,717 +227,560 @@
     30,
     10
    ]
-  },
-  "lanterns": {
-   "file": "objects/lanterns.png",
-   "w": 40,
-   "h": 72,
-   "block": [
-    10,
-    8
-   ]
-  },
-  "bush": {
-   "file": "objects/bush.png",
-   "w": 64,
-   "h": 64,
-   "block": [
-    30,
-    10
-   ]
-  },
-  "stilt_house": {
-   "file": "objects/stilt_house.png",
-   "w": 224,
-   "h": 202,
-   "block": [
-    170,
-    50
-   ]
-  },
-  "shop_house": {
-   "file": "objects/shop_house.png",
-   "w": 202,
-   "h": 179,
-   "block": [
-    150,
-    46
-   ]
-  },
-  "stall": {
-   "file": "objects/stall.png",
-   "w": 64,
-   "h": 64,
-   "block": [
-    56,
-    20
-   ]
-  },
-  "teak_house": {
-   "file": "objects/teak_house.png",
-   "w": 208,
-   "h": 208,
-   "block": [
-    150,
-    46
-   ]
-  },
-  "veg_shop": {
-   "file": "objects/veg_shop.png",
-   "w": 166,
-   "h": 146,
-   "block": [
-    130,
-    40
-   ]
-  },
-  "umbrella_stall": {
-   "file": "objects/umbrella_stall.png",
-   "w": 64,
-   "h": 64,
-   "block": [
-    44,
-    16
-   ]
-  },
-  "fruit_cart": {
-   "file": "objects/fruit_cart.png",
-   "w": 56,
-   "h": 48,
-   "block": [
-    40,
-    14
-   ]
-  },
-  "crates": {
-   "file": "objects/crates.png",
-   "w": 48,
-   "h": 40,
-   "block": [
-    32,
-    12
-   ]
   }
  },
  "objects": [
   {
-   "type": "frangipani",
-   "x": 1136,
-   "y": 96
+   "type": "thai_house",
+   "x": 96,
+   "y": 499
   },
   {
-   "type": "frangipani",
-   "x": 1296,
-   "y": 96
+   "type": "thai_house",
+   "x": 1504,
+   "y": 493
   },
   {
-   "type": "frangipani",
-   "x": 1008,
-   "y": 96
+   "type": "thai_house",
+   "x": 576,
+   "y": 262
   },
   {
-   "type": "frangipani",
-   "x": 400,
-   "y": 96
+   "type": "thai_house",
+   "x": 1075,
+   "y": 224
   },
   {
-   "type": "bush",
-   "x": 592,
-   "y": 96
+   "type": "thai_house",
+   "x": 1510,
+   "y": 1088
   },
   {
-   "type": "bush",
-   "x": 528,
-   "y": 96
+   "type": "thai_house",
+   "x": 563,
+   "y": 1261
   },
   {
-   "type": "flowers",
-   "x": 1488,
-   "y": 96
+   "type": "thai_house",
+   "x": 989,
+   "y": 1274
   },
   {
-   "type": "flowers",
-   "x": 176,
-   "y": 96
+   "type": "thai_house",
+   "x": 160,
+   "y": 211
   },
   {
-   "type": "flowers",
-   "x": 272,
-   "y": 96
+   "type": "banner_purple",
+   "x": 694,
+   "y": 365
   },
   {
-   "type": "flowers",
-   "x": 48,
-   "y": 96
+   "type": "banner_yellow",
+   "x": 941,
+   "y": 435
   },
   {
-   "type": "flowers",
-   "x": 112,
-   "y": 96
+   "type": "banner_green",
+   "x": 938,
+   "y": 237
   },
   {
-   "type": "flowers",
-   "x": 1552,
-   "y": 96
+   "type": "table",
+   "x": 640,
+   "y": 467
+  },
+  {
+   "type": "bench",
+   "x": 525,
+   "y": 563
+  },
+  {
+   "type": "fence",
+   "x": 256,
+   "y": 554
+  },
+  {
+   "type": "fence",
+   "x": 179,
+   "y": 554
+  },
+  {
+   "type": "barrels",
+   "x": 326,
+   "y": 525
+  },
+  {
+   "type": "jars",
+   "x": 595,
+   "y": 461
+  },
+  {
+   "type": "lamp",
+   "x": 710,
+   "y": 160
+  },
+  {
+   "type": "lamp",
+   "x": 922,
+   "y": 160
+  },
+  {
+   "type": "lamp",
+   "x": 710,
+   "y": 512
+  },
+  {
+   "type": "lamp",
+   "x": 922,
+   "y": 512
+  },
+  {
+   "type": "lamp",
+   "x": 704,
+   "y": 851
+  },
+  {
+   "type": "lamp",
+   "x": 928,
+   "y": 851
+  },
+  {
+   "type": "lamp",
+   "x": 704,
+   "y": 1120
+  },
+  {
+   "type": "lamp",
+   "x": 928,
+   "y": 1120
+  },
+  {
+   "type": "lamp",
+   "x": 1376,
+   "y": 554
+  },
+  {
+   "type": "lamp",
+   "x": 346,
+   "y": 765
+  },
+  {
+   "type": "lamp",
+   "x": 1331,
+   "y": 806
   },
   {
    "type": "palm",
-   "x": 1392,
-   "y": 160
+   "x": 243,
+   "y": 378
   },
   {
-   "type": "flowers",
-   "x": 1200,
-   "y": 160
+   "type": "palm",
+   "x": 45,
+   "y": 301
   },
   {
-   "type": "flowers",
-   "x": 1488,
-   "y": 160
+   "type": "palm",
+   "x": 307,
+   "y": 230
   },
   {
-   "type": "flowers",
-   "x": 1552,
-   "y": 160
+   "type": "palm",
+   "x": 1331,
+   "y": 173
   },
   {
-   "type": "flowers",
-   "x": 48,
-   "y": 160
+   "type": "palm",
+   "x": 1530,
+   "y": 314
+  },
+  {
+   "type": "palm",
+   "x": 403,
+   "y": 877
+  },
+  {
+   "type": "palm",
+   "x": 1062,
+   "y": 966
+  },
+  {
+   "type": "palm",
+   "x": 1510,
+   "y": 845
+  },
+  {
+   "type": "palm",
+   "x": 51,
+   "y": 1184
+  },
+  {
+   "type": "palm",
+   "x": 1402,
+   "y": 1203
+  },
+  {
+   "type": "palm",
+   "x": 1069,
+   "y": 1242
+  },
+  {
+   "type": "frangipani",
+   "x": 1280,
+   "y": 493
+  },
+  {
+   "type": "frangipani",
+   "x": 179,
+   "y": 845
+  },
+  {
+   "type": "frangipani",
+   "x": 422,
+   "y": 1277
+  },
+  {
+   "type": "frangipani",
+   "x": 1197,
+   "y": 141
+  },
+  {
+   "type": "frangipani",
+   "x": 448,
+   "y": 128
+  },
+  {
+   "type": "frangipani",
+   "x": 1466,
+   "y": 960
+  },
+  {
+   "type": "stall_rainbow",
+   "x": 531,
+   "y": 854
+  },
+  {
+   "type": "stall_purple",
+   "x": 646,
+   "y": 922
+  },
+  {
+   "type": "stall_green",
+   "x": 646,
+   "y": 1053
+  },
+  {
+   "type": "stall_red",
+   "x": 979,
+   "y": 1018
+  },
+  {
+   "type": "stall_blue",
+   "x": 301,
+   "y": 1203
+  },
+  {
+   "type": "stall_orange",
+   "x": 397,
+   "y": 1101
+  },
+  {
+   "type": "stall_blue",
+   "x": 1331,
+   "y": 550
+  },
+  {
+   "type": "table",
+   "x": 998,
+   "y": 522
+  },
+  {
+   "type": "barrels",
+   "x": 1216,
+   "y": 554
+  },
+  {
+   "type": "jars",
+   "x": 448,
+   "y": 915
+  },
+  {
+   "type": "jars",
+   "x": 1050,
+   "y": 1024
+  },
+  {
+   "type": "barrels",
+   "x": 294,
+   "y": 1101
+  },
+  {
+   "type": "fence",
+   "x": 109,
+   "y": 1261
+  },
+  {
+   "type": "fence",
+   "x": 256,
+   "y": 1267
+  },
+  {
+   "type": "banana",
+   "x": 1331,
+   "y": 934
+  },
+  {
+   "type": "banana",
+   "x": 320,
+   "y": 435
+  },
+  {
+   "type": "banana",
+   "x": 1376,
+   "y": 301
+  },
+  {
+   "type": "banana",
+   "x": 1171,
+   "y": 790
+  },
+  {
+   "type": "banana",
+   "x": 58,
+   "y": 890
+  },
+  {
+   "type": "pots",
+   "x": 1088,
+   "y": 979
+  },
+  {
+   "type": "pots",
+   "x": 1466,
+   "y": 1139
+  },
+  {
+   "type": "pots",
+   "x": 1568,
+   "y": 1133
+  },
+  {
+   "type": "pots",
+   "x": 38,
+   "y": 550
+  },
+  {
+   "type": "pots",
+   "x": 1216,
+   "y": 474
+  },
+  {
+   "type": "jars",
+   "x": 1370,
+   "y": 1139
   },
   {
    "type": "bush",
-   "x": 368,
-   "y": 192
-  },
-  {
-   "type": "flowers",
-   "x": 432,
-   "y": 192
-  },
-  {
-   "type": "flowers",
-   "x": 1264,
-   "y": 224
-  },
-  {
-   "type": "flowers",
-   "x": 976,
-   "y": 224
-  },
-  {
-   "type": "flowers",
-   "x": 720,
-   "y": 224
-  },
-  {
-   "type": "teak_house",
-   "x": 560,
-   "y": 256
+   "x": 38,
+   "y": 70
   },
   {
    "type": "bush",
-   "x": 368,
-   "y": 256
+   "x": 314,
+   "y": 64
+  },
+  {
+   "type": "bush",
+   "x": 986,
+   "y": 77
+  },
+  {
+   "type": "bush",
+   "x": 1555,
+   "y": 147
+  },
+  {
+   "type": "bush",
+   "x": 1133,
+   "y": 550
+  },
+  {
+   "type": "bush",
+   "x": 1562,
+   "y": 1242
+  },
+  {
+   "type": "bush",
+   "x": 1254,
+   "y": 832
+  },
+  {
+   "type": "bush",
+   "x": 45,
+   "y": 781
   },
   {
    "type": "flowers",
-   "x": 1328,
-   "y": 256
-  },
-  {
-   "type": "flowers",
-   "x": 48,
-   "y": 256
-  },
-  {
-   "type": "lanterns",
-   "x": 720,
-   "y": 288
-  },
-  {
-   "type": "lanterns",
-   "x": 912,
-   "y": 288
-  },
-  {
-   "type": "stilt_house",
-   "x": 1104,
-   "y": 288
-  },
-  {
-   "type": "flowers",
-   "x": 336,
+   "x": 96,
    "y": 320
   },
   {
-   "type": "palm",
-   "x": 48,
-   "y": 352
+   "type": "flowers",
+   "x": 333,
+   "y": 160
   },
   {
    "type": "flowers",
-   "x": 720,
+   "x": 659,
+   "y": 160
+  },
+  {
+   "type": "flowers",
+   "x": 973,
+   "y": 320
+  },
+  {
+   "type": "flowers",
+   "x": 1171,
+   "y": 294
+  },
+  {
+   "type": "flowers",
+   "x": 1453,
+   "y": 211
+  },
+  {
+   "type": "flowers",
+   "x": 1203,
    "y": 384
   },
   {
    "type": "flowers",
-   "x": 240,
-   "y": 416
+   "x": 1555,
+   "y": 384
   },
   {
    "type": "flowers",
-   "x": 304,
-   "y": 416
-  },
-  {
-   "type": "pots",
-   "x": 112,
-   "y": 416
+   "x": 109,
+   "y": 787
   },
   {
    "type": "flowers",
-   "x": 1520,
-   "y": 448
+   "x": 243,
+   "y": 909
   },
   {
    "type": "flowers",
-   "x": 688,
-   "y": 448
-  },
-  {
-   "type": "pots",
-   "x": 1392,
-   "y": 448
-  },
-  {
-   "type": "umbrella_stall",
-   "x": 624,
-   "y": 480
-  },
-  {
-   "type": "umbrella_stall",
-   "x": 1008,
-   "y": 480
-  },
-  {
-   "type": "flowers",
-   "x": 48,
-   "y": 480
-  },
-  {
-   "type": "flowers",
-   "x": 304,
-   "y": 480
-  },
-  {
-   "type": "lanterns",
-   "x": 720,
-   "y": 512
-  },
-  {
-   "type": "lanterns",
-   "x": 912,
-   "y": 512
-  },
-  {
-   "type": "stall",
-   "x": 400,
-   "y": 544
-  },
-  {
-   "type": "stall",
-   "x": 1328,
-   "y": 544
-  },
-  {
-   "type": "shop_house",
-   "x": 176,
-   "y": 544
-  },
-  {
-   "type": "veg_shop",
-   "x": 1456,
-   "y": 576
-  },
-  {
-   "type": "umbrella_stall",
-   "x": 304,
-   "y": 768
-  },
-  {
-   "type": "umbrella_stall",
-   "x": 1360,
-   "y": 768
-  },
-  {
-   "type": "flowers",
-   "x": 1552,
-   "y": 768
-  },
-  {
-   "type": "flowers",
-   "x": 176,
-   "y": 768
-  },
-  {
-   "type": "flowers",
-   "x": 1104,
-   "y": 768
-  },
-  {
-   "type": "stall",
-   "x": 432,
-   "y": 800
-  },
-  {
-   "type": "crates",
-   "x": 368,
-   "y": 800
-  },
-  {
-   "type": "crates",
-   "x": 1296,
-   "y": 800
-  },
-  {
-   "type": "crates",
-   "x": 240,
-   "y": 800
-  },
-  {
-   "type": "flowers",
-   "x": 80,
-   "y": 800
-  },
-  {
-   "type": "lanterns",
-   "x": 720,
-   "y": 832
-  },
-  {
-   "type": "lanterns",
-   "x": 912,
-   "y": 832
-  },
-  {
-   "type": "stall",
-   "x": 1168,
-   "y": 832
-  },
-  {
-   "type": "shop_house",
-   "x": 1456,
-   "y": 896
-  },
-  {
-   "type": "frangipani",
-   "x": 112,
-   "y": 896
-  },
-  {
-   "type": "fruit_cart",
-   "x": 656,
-   "y": 928
-  },
-  {
-   "type": "flowers",
-   "x": 720,
-   "y": 928
-  },
-  {
-   "type": "fruit_cart",
-   "x": 944,
-   "y": 960
-  },
-  {
-   "type": "frangipani",
-   "x": 48,
+   "x": 77,
    "y": 992
   },
   {
-   "type": "frangipani",
-   "x": 560,
-   "y": 992
-  },
-  {
-   "type": "palm",
-   "x": 1040,
-   "y": 992
-  },
-  {
-   "type": "bush",
-   "x": 656,
-   "y": 992
-  },
-  {
-   "type": "fruit_cart",
-   "x": 1424,
-   "y": 1024
+   "type": "flowers",
+   "x": 570,
+   "y": 1069
   },
   {
    "type": "flowers",
-   "x": 208,
-   "y": 1024
+   "x": 474,
+   "y": 781
   },
   {
    "type": "flowers",
-   "x": 720,
-   "y": 1024
-  },
-  {
-   "type": "pots",
-   "x": 912,
-   "y": 1024
-  },
-  {
-   "type": "bush",
-   "x": 976,
-   "y": 1056
+   "x": 1139,
+   "y": 800
   },
   {
    "type": "flowers",
-   "x": 1552,
-   "y": 1056
+   "x": 1523,
+   "y": 781
   },
   {
    "type": "flowers",
-   "x": 1488,
-   "y": 1056
-  },
-  {
-   "type": "lanterns",
-   "x": 720,
-   "y": 1088
-  },
-  {
-   "type": "lanterns",
-   "x": 912,
-   "y": 1088
-  },
-  {
-   "type": "umbrella_stall",
-   "x": 624,
-   "y": 1088
-  },
-  {
-   "type": "frangipani",
-   "x": 144,
-   "y": 1088
-  },
-  {
-   "type": "bush",
-   "x": 528,
-   "y": 1088
+   "x": 1549,
+   "y": 973
   },
   {
    "type": "flowers",
-   "x": 1424,
-   "y": 1088
+   "x": 1082,
+   "y": 1133
   },
   {
    "type": "flowers",
-   "x": 240,
-   "y": 1088
-  },
-  {
-   "type": "pots",
-   "x": 304,
-   "y": 1088
-  },
-  {
-   "type": "pots",
-   "x": 368,
-   "y": 1088
+   "x": 1242,
+   "y": 1261
   },
   {
    "type": "flowers",
-   "x": 48,
-   "y": 1088
+   "x": 1376,
+   "y": 1075
   },
   {
    "type": "flowers",
-   "x": 1040,
-   "y": 1088
+   "x": 1485,
+   "y": 1235
   },
   {
    "type": "flowers",
-   "x": 1136,
-   "y": 1120
+   "x": 499,
+   "y": 211
   },
   {
    "type": "flowers",
-   "x": 464,
-   "y": 1120
-  },
-  {
-   "type": "pots",
-   "x": 1552,
-   "y": 1120
-  },
-  {
-   "type": "crates",
-   "x": 688,
-   "y": 1152
-  },
-  {
-   "type": "crates",
-   "x": 976,
-   "y": 1152
-  },
-  {
-   "type": "flowers",
-   "x": 400,
-   "y": 1152
-  },
-  {
-   "type": "flowers",
-   "x": 240,
-   "y": 1152
-  },
-  {
-   "type": "flowers",
-   "x": 48,
-   "y": 1152
-  },
-  {
-   "type": "flowers",
-   "x": 304,
-   "y": 1152
-  },
-  {
-   "type": "pots",
-   "x": 1072,
-   "y": 1152
-  },
-  {
-   "type": "flowers",
-   "x": 1168,
-   "y": 1184
-  },
-  {
-   "type": "flowers",
-   "x": 1296,
-   "y": 1184
-  },
-  {
-   "type": "flowers",
-   "x": 1360,
-   "y": 1184
-  },
-  {
-   "type": "pots",
-   "x": 1232,
-   "y": 1184
-  },
-  {
-   "type": "pots",
-   "x": 912,
-   "y": 1184
-  },
-  {
-   "type": "flowers",
-   "x": 304,
-   "y": 1216
-  },
-  {
-   "type": "pots",
-   "x": 48,
-   "y": 1216
-  },
-  {
-   "type": "stilt_house",
-   "x": 528,
-   "y": 1248
-  },
-  {
-   "type": "stilt_house",
-   "x": 1488,
-   "y": 1248
-  },
-  {
-   "type": "flowers",
-   "x": 688,
-   "y": 1248
-  },
-  {
-   "type": "flowers",
-   "x": 1168,
-   "y": 1248
-  },
-  {
-   "type": "flowers",
-   "x": 1328,
-   "y": 1248
-  },
-  {
-   "type": "pots",
-   "x": 368,
-   "y": 1248
-  },
-  {
-   "type": "flowers",
-   "x": 1232,
-   "y": 1248
-  },
-  {
-   "type": "teak_house",
-   "x": 176,
-   "y": 1280
-  },
-  {
-   "type": "veg_shop",
-   "x": 1040,
-   "y": 1280
+   "x": 1248,
+   "y": 989
   }
  ],
- "blockedTerrains": [],
+ "blockedTerrains": [
+  "water"
+ ],
  "grid": [
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaccccaaaaaa",
+  "aaaaacccaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaccccccccaaa",
+  "aaccccccccaaaaaaaaaaaaabbbbbaaaaaaaaaaaccccccccaaa",
+  "aaaaaacaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaacccaaaaa",
   "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
   "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
   "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaacccccccaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaacccccccaabbbbbaaacccccccaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaacccccccaabbbbbaaacccccccaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaacccccccaabbbbbaaacccccccaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaacccccccaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
-  "aaaaaaaaaaaacccccccaaaabbbbbaaaaaacccccccaaaaaaaaa",
-  "aacccccccaaacccccccaaaabbbbbbbaaaacccccccaaaaaaaaa",
-  "aacccccccaaacccccccaabbbbbbbbbbaaacccccccaccccccca",
-  "aacccccccaaacccccccabbbbbbbbbbbbaacccccccaccccccca",
-  "aaaaaaaaaaaaaacccaabbbbbbbbbbbbbbaaacccaaaaaaaaaaa",
-  "bbbbbbbbbbbbbbbcbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaccccaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaacccaaaaaaaaa",
+  "aaaaaaaaaaaaaaacccccaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaccaaaccaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaccaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaacaaaaaaaabbbbbaaaaaaaaaaaaaaaccaaaaa",
+  "aaaaaaaaaaacccccccaaaaabbbbbaaaaaaaaaaaaaaaccaaaaa",
+  "aaaaaaaaaacccccccccaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaccccccccaaabbbbbbbbaaaaaaaaaaaaaaaaaaaa",
+  "acccaaaaaaaaccccccaabbbbbbbbbbbaaaaaaaaaaaaaaccccc",
+  "acccccaaaaaaacccaaaabbbbbbbbbbbbaaaaaaaaaaaaaaaaca",
   "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
   "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
   "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
-  "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbbb",
-  "aaaaaaaaaacccccccccccccbbbbbbbbbbaaaacccaaaaaaaaaa",
-  "aaaaaaaaacccccccccccccccbbbbbbbbaaaaacccaaaaaaaaaa",
-  "aaaaaaaaaccccccccccccccbbbbbbbbaaaaaacccaaccccccca",
-  "aaaaaaaaacccaaaaaaaaaaabbbbbbbaaaaaaacccaaccccccca",
-  "aaaaaaaaacccaaaaaaaaaaabbbbbaaaaaaaaacccaaccccccca",
-  "aaaaaaacccccccaaaaaaaaabbbbbaaaaaaaaacccaaccccccca",
-  "aaaaaaacccccccaaaaaaaaabbbbbaaaaaaaaacccaaaaaaaaaa",
-  "aaaaaaacccccccaaaaaaaaabbbbbaaaaaaaaacccaaaaaaaaaa",
-  "aaaaaaacccccccaaaaaaaaabbbbbaaaaaaaacccccccaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaacccccccaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaacccccccaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaacccccccaaaaaaa",
-  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaa",
-  "aaaaaaaaaaaaacccccccaaabbbbbaaaaaaaaaaaaaaaccccccc",
-  "aacccccccaaaacccccccaaabbbbbacccccccaaaaaaaccccccc",
-  "aacccccccaaaacccccccaaabbbbbacccccccaaaaaaaccccccc",
-  "aacccccccaaaacccccccaaabbbbbacccccccaaaaaaaccccccc"
+  "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "aaaaaaaaacccaaaaaaabbbbbbbbbbbbbaaaaaaaaaaawwaaaaa",
+  "aaaaaaaaacccaaaaaaaabbbbbbbbbbbaaaaaaaaaaaawwaaaaa",
+  "aaaaaaaaaccaaaaaaaaaabbbbbbbbbaaaaaaaaaaaaawwaaaaa",
+  "aaaaaaaaaccaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaawwaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaawwaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaawwaaaaa",
+  "aaaaaaaccccccccccccaaaabbbbbaaaaaaaaaaaaaawwwaaaaa",
+  "aaaaaaccccccccccccccaaabbbbbaaaaaaaaaaaaawwwaaaaaa",
+  "aaaaaacccccccccccccaaaabbbbbaaaccccccaaaawwaaaaaaa",
+  "aaaaaaccccccccccaaaaaaabbbbbaaccccccccaaaaaaaaaaaa",
+  "aaaaaaacccccaaaaaaaaaaabbbbbaccccccccawwaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaacaaaaaawwwaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaawwwaaaaaaaaaaa",
+  "aaaaccccaaaaaaaaaaaaaaabbbbbaaaaaaaawwacaaaaaaaaaa",
+  "aaaccccccaaaaaaaaaaaaaabbbbbaaaaaaawwwacccccaaaaaa",
+  "aaacccccaaaaaaaaaaaaaaabbbbbaaaaaaawwacccccccaaaaa",
+  "aaaaccccaaaaaaaaaaaaaaabbbbbaaaaaaawwaaaccaaaaaaaa"
  ],
  "legend": {
   "a": "grass",
   "b": "cobble",
-  "c": "dirt"
+  "c": "dirt",
+  "w": "water"
  },
  "markers": {
   "spawn": [
