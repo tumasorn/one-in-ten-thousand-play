@@ -2404,5 +2404,133 @@
   "atlas": "rift_ice_atlas",
   "dirs": true,
   "stride": 58
+ },
+ "bolthawk": {
+  "w": 80,
+  "h": 80,
+  "anchor": [
+   0.5,
+   0.925
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 12,
+   "attack": 13
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 9,
+   "walk_e": 8,
+   "attack_e": 9,
+   "walk_n": 8,
+   "attack_n": 9
+  },
+  "atlas": "rift_bolt_atlas",
+  "dirs": true,
+  "stride": 46
+ },
+ "boltorb": {
+  "w": 80,
+  "h": 80,
+  "anchor": [
+   0.5,
+   0.925
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 12
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 7,
+   "walk_e": 8,
+   "attack_e": 6,
+   "walk_n": 8,
+   "attack_n": 7
+  },
+  "atlas": "rift_bolt_atlas",
+  "dirs": true,
+  "stride": 40
+ },
+ "cloudknight": {
+  "w": 80,
+  "h": 80,
+  "anchor": [
+   0.5,
+   0.925
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 10,
+   "attack": 10,
+   "idle": 2
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 6,
+   "idle": 2,
+   "walk_e": 8,
+   "attack_e": 6,
+   "idle_e": 2,
+   "walk_n": 8,
+   "attack_n": 7,
+   "idle_n": 2
+  },
+  "atlas": "rift_bolt_atlas",
+  "dirs": true,
+  "stride": 40
+ },
+ "stormkinnari": {
+  "w": 80,
+  "h": 80,
+  "anchor": [
+   0.5,
+   0.925
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 11,
+   "attack": 12
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 9,
+   "walk_e": 8,
+   "attack_e": 9,
+   "walk_n": 8,
+   "attack_n": 9
+  },
+  "atlas": "rift_bolt_atlas",
+  "dirs": true,
+  "stride": 40
+ },
+ "ramasun": {
+  "w": 128,
+  "h": 128,
+  "anchor": [
+   0.5,
+   0.9531
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 11,
+   "idle": 2
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 7,
+   "idle": 2,
+   "walk_e": 8,
+   "attack_e": 7,
+   "idle_e": 2,
+   "walk_n": 8,
+   "attack_n": 7,
+   "idle_n": 2
+  },
+  "atlas": "rift_bolt_atlas",
+  "dirs": true,
+  "stride": 58
  }
 }

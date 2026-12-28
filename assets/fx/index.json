@@ -1164,5 +1164,71 @@
    0.4922
   ],
   "loop": false
+ },
+ "rb_burst": {
+  "frames": 9,
+  "fps": 17.86,
+  "w": 143,
+  "h": 105,
+  "origin": [
+   0.3986,
+   0.419
+  ],
+  "loop": false
+ },
+ "rb_charge": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 129,
+  "h": 128,
+  "origin": [
+   0.4961,
+   0.4922
+  ],
+  "loop": false
+ },
+ "rb_strike": {
+  "frames": 9,
+  "fps": 20.0,
+  "w": 160,
+  "h": 340,
+  "origin": [
+   0.5,
+   0.8824
+  ],
+  "loop": false
+ },
+ "rb_beam": {
+  "frames": 8,
+  "fps": 14.08,
+  "w": 345,
+  "h": 80,
+  "origin": [
+   0.0232,
+   0.475
+  ],
+  "loop": true
+ },
+ "rb_field": {
+  "frames": 10,
+  "fps": 12.05,
+  "w": 128,
+  "h": 88,
+  "origin": [
+   0.5,
+   0.5682
+  ],
+  "loop": true
+ },
+ "rb_axe": {
+  "frames": 1,
+  "fps": 10,
+  "w": 56,
+  "h": 77,
+  "origin": [
+   0.5,
+   0.42
+  ],
+  "loop": true
  }
 }
