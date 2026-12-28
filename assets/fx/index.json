@@ -1065,5 +1065,104 @@
    0.5
   ],
   "loop": false
+ },
+ "ri_breath": {
+  "frames": 8,
+  "fps": 12.05,
+  "w": 264,
+  "h": 126,
+  "origin": [
+   0.0227,
+   0.4683
+  ],
+  "loop": true
+ },
+ "ri_lance": {
+  "frames": 8,
+  "fps": 12.05,
+  "w": 174,
+  "h": 84,
+  "origin": [
+   0.8161,
+   0.5
+  ],
+  "loop": true
+ },
+ "ri_fang": {
+  "frames": 17,
+  "fps": 15.87,
+  "w": 200,
+  "h": 122,
+  "origin": [
+   0.505,
+   0.7459
+  ],
+  "loop": false
+ },
+ "ri_charge": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 128,
+  "h": 128,
+  "origin": [
+   0.4922,
+   0.4922
+  ],
+  "loop": false
+ },
+ "rf_fang": {
+  "frames": 17,
+  "fps": 15.87,
+  "w": 200,
+  "h": 122,
+  "origin": [
+   0.505,
+   0.7459
+  ],
+  "loop": false
+ },
+ "rf_meteor": {
+  "frames": 17,
+  "fps": 17.86,
+  "w": 255,
+  "h": 295,
+  "origin": [
+   0.4157,
+   0.8542
+  ],
+  "loop": false
+ },
+ "rf_flame": {
+  "frames": 8,
+  "fps": 12.05,
+  "w": 99,
+  "h": 123,
+  "origin": [
+   0.5152,
+   0.9024
+  ],
+  "loop": true
+ },
+ "rf_blade": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 184,
+  "h": 67,
+  "origin": [
+   0.8696,
+   0.5373
+  ],
+  "loop": true
+ },
+ "rf_charge": {
+  "frames": 12,
+  "fps": 12.05,
+  "w": 129,
+  "h": 128,
+  "origin": [
+   0.4961,
+   0.4922
+  ],
+  "loop": false
  }
 }

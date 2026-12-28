@@ -2150,20 +2150,24 @@
   ],
   "facing": "front",
   "fps": {
-   "walk": 12,
-   "attack": 13
+   "walk": 10,
+   "attack": 13,
+   "idle": 2
   },
   "anims": {
    "walk": 8,
    "attack": 9,
+   "idle": 2,
    "walk_e": 8,
    "attack_e": 9,
+   "idle_e": 2,
    "walk_n": 8,
-   "attack_n": 9
+   "attack_n": 7,
+   "idle_n": 2
   },
   "atlas": "rift_atlas",
   "dirs": true,
-  "stride": 46
+  "stride": 60
  },
  "lavaspirit": {
   "w": 80,
@@ -2198,20 +2202,24 @@
   ],
   "facing": "front",
   "fps": {
-   "walk": 7,
-   "attack": 11
+   "walk": 10,
+   "attack": 10,
+   "idle": 2
   },
   "anims": {
-   "walk": 7,
-   "attack": 9,
-   "walk_e": 6,
-   "attack_e": 9,
-   "walk_n": 7,
-   "attack_n": 9
+   "walk": 8,
+   "attack": 6,
+   "idle": 2,
+   "walk_e": 8,
+   "attack_e": 6,
+   "idle_e": 2,
+   "walk_n": 8,
+   "attack_n": 6,
+   "idle_n": 2
   },
   "atlas": "rift_atlas",
   "dirs": true,
-  "stride": 34
+  "stride": 40
  },
  "firehong": {
   "w": 80,
@@ -2227,11 +2235,11 @@
   },
   "anims": {
    "walk": 9,
-   "attack": 9,
+   "attack": 6,
    "walk_e": 9,
-   "attack_e": 9,
+   "attack_e": 7,
    "walk_n": 9,
-   "attack_n": 9
+   "attack_n": 6
   },
   "atlas": "rift_atlas",
   "dirs": true,
@@ -2246,19 +2254,155 @@
   ],
   "facing": "front",
   "fps": {
-   "walk": 7,
-   "attack": 10
+   "walk": 8,
+   "attack": 10,
+   "idle": 2
   },
   "anims": {
-   "walk": 5,
-   "attack": 7,
+   "walk": 8,
+   "attack": 9,
+   "idle": 2,
    "walk_e": 8,
-   "attack_e": 7,
-   "walk_n": 5,
-   "attack_n": 9
+   "attack_e": 9,
+   "idle_e": 2,
+   "walk_n": 8,
+   "attack_n": 9,
+   "idle_n": 2
   },
   "atlas": "rift_atlas",
   "dirs": true,
+  "stride": 58
+ },
+ "icestag": {
+  "w": 80,
+  "h": 80,
+  "anchor": [
+   0.5,
+   0.925
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 10,
+   "attack": 13,
+   "idle": 2
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 7,
+   "idle": 2,
+   "walk_e": 8,
+   "attack_e": 7,
+   "idle_e": 2,
+   "walk_n": 8,
+   "attack_n": 7,
+   "idle_n": 2
+  },
+  "atlas": "rift_ice_atlas",
+  "dirs": true,
   "stride": 50
+ },
+ "snowspirit": {
+  "w": 80,
+  "h": 80,
+  "anchor": [
+   0.5,
+   0.925
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 6,
+   "attack": 12
+  },
+  "anims": {
+   "walk": 4,
+   "attack": 9,
+   "walk_e": 4,
+   "attack_e": 9,
+   "walk_n": 4,
+   "attack_n": 9
+  },
+  "atlas": "rift_ice_atlas",
+  "dirs": true,
+  "stride": 40
+ },
+ "glaciergiant": {
+  "w": 80,
+  "h": 80,
+  "anchor": [
+   0.5,
+   0.925
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 10,
+   "attack": 10,
+   "idle": 2
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 6,
+   "idle": 2,
+   "walk_e": 8,
+   "attack_e": 6,
+   "idle_e": 2,
+   "walk_n": 8,
+   "attack_n": 6,
+   "idle_n": 2
+  },
+  "atlas": "rift_ice_atlas",
+  "dirs": true,
+  "stride": 40
+ },
+ "frostnaga": {
+  "w": 80,
+  "h": 80,
+  "anchor": [
+   0.5,
+   0.925
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 9,
+   "attack": 12
+  },
+  "anims": {
+   "walk": 9,
+   "attack": 9,
+   "walk_e": 9,
+   "attack_e": 9,
+   "walk_n": 9,
+   "attack_n": 9
+  },
+  "atlas": "rift_ice_atlas",
+  "dirs": true,
+  "stride": 40
+ },
+ "hemant": {
+  "w": 128,
+  "h": 128,
+  "anchor": [
+   0.5,
+   0.9531
+  ],
+  "facing": "front",
+  "fps": {
+   "walk": 8,
+   "attack": 11,
+   "idle": 2
+  },
+  "anims": {
+   "walk": 8,
+   "attack": 9,
+   "idle": 2,
+   "walk_e": 8,
+   "attack_e": 9,
+   "idle_e": 2,
+   "walk_n": 8,
+   "attack_n": 7,
+   "idle_n": 2
+  },
+  "atlas": "rift_ice_atlas",
+  "dirs": true,
+  "stride": 58
  }
 }
