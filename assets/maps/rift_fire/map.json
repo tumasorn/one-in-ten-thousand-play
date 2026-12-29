@@ -1,0 +1,875 @@
+{
+ "name": "rift_fire",
+ "tile": 32,
+ "width": 96,
+ "height": 72,
+ "pixelWidth": 3072,
+ "pixelHeight": 2304,
+ "chunks": [
+  {
+   "x": 0,
+   "y": 0,
+   "file": "ground_0_0.png"
+  },
+  {
+   "x": 1024,
+   "y": 0,
+   "file": "ground_1_0.png"
+  },
+  {
+   "x": 2048,
+   "y": 0,
+   "file": "ground_2_0.png"
+  },
+  {
+   "x": 0,
+   "y": 1024,
+   "file": "ground_0_1.png"
+  },
+  {
+   "x": 1024,
+   "y": 1024,
+   "file": "ground_1_1.png"
+  },
+  {
+   "x": 2048,
+   "y": 1024,
+   "file": "ground_2_1.png"
+  },
+  {
+   "x": 0,
+   "y": 2048,
+   "file": "ground_0_2.png"
+  },
+  {
+   "x": 1024,
+   "y": 2048,
+   "file": "ground_1_2.png"
+  },
+  {
+   "x": 2048,
+   "y": 2048,
+   "file": "ground_2_2.png"
+  }
+ ],
+ "objectTypes": {
+  "gate": {
+   "file": "objects/gate.png",
+   "w": 240,
+   "h": 208,
+   "block": [
+    200,
+    40
+   ]
+  },
+  "burnt": {
+   "file": "objects/burnt.png",
+   "w": 96,
+   "h": 112,
+   "block": [
+    20,
+    10
+   ]
+  },
+  "spikes": {
+   "file": "objects/spikes.png",
+   "w": 80,
+   "h": 88,
+   "block": [
+    44,
+    16
+   ]
+  },
+  "vent": {
+   "file": "objects/vent.png",
+   "w": 72,
+   "h": 56,
+   "block": [
+    40,
+    16
+   ]
+  },
+  "ruin": {
+   "file": "objects/ruin.png",
+   "w": 56,
+   "h": 104,
+   "block": [
+    30,
+    14
+   ]
+  },
+  "skull": {
+   "file": "objects/skull.png",
+   "w": 96,
+   "h": 80,
+   "block": [
+    56,
+    20
+   ]
+  },
+  "brazier": {
+   "file": "objects/brazier.png",
+   "w": 48,
+   "h": 80,
+   "block": [
+    22,
+    12
+   ]
+  }
+ },
+ "objects": [
+  {
+   "type": "spikes",
+   "x": 912,
+   "y": 160
+  },
+  {
+   "type": "burnt",
+   "x": 1776,
+   "y": 192
+  },
+  {
+   "type": "spikes",
+   "x": 400,
+   "y": 224
+  },
+  {
+   "type": "burnt",
+   "x": 1936,
+   "y": 224
+  },
+  {
+   "type": "brazier",
+   "x": 2576,
+   "y": 224
+  },
+  {
+   "type": "gate",
+   "x": 2416,
+   "y": 256
+  },
+  {
+   "type": "burnt",
+   "x": 1072,
+   "y": 256
+  },
+  {
+   "type": "burnt",
+   "x": 1680,
+   "y": 288
+  },
+  {
+   "type": "burnt",
+   "x": 912,
+   "y": 288
+  },
+  {
+   "type": "vent",
+   "x": 2032,
+   "y": 288
+  },
+  {
+   "type": "brazier",
+   "x": 208,
+   "y": 288
+  },
+  {
+   "type": "burnt",
+   "x": 1200,
+   "y": 320
+  },
+  {
+   "type": "ruin",
+   "x": 2160,
+   "y": 352
+  },
+  {
+   "type": "brazier",
+   "x": 2672,
+   "y": 352
+  },
+  {
+   "type": "spikes",
+   "x": 784,
+   "y": 352
+  },
+  {
+   "type": "spikes",
+   "x": 624,
+   "y": 384
+  },
+  {
+   "type": "spikes",
+   "x": 1392,
+   "y": 384
+  },
+  {
+   "type": "burnt",
+   "x": 1552,
+   "y": 384
+  },
+  {
+   "type": "ruin",
+   "x": 1744,
+   "y": 416
+  },
+  {
+   "type": "spikes",
+   "x": 2032,
+   "y": 416
+  },
+  {
+   "type": "skull",
+   "x": 176,
+   "y": 448
+  },
+  {
+   "type": "ruin",
+   "x": 1072,
+   "y": 480
+  },
+  {
+   "type": "burnt",
+   "x": 848,
+   "y": 480
+  },
+  {
+   "type": "skull",
+   "x": 1232,
+   "y": 480
+  },
+  {
+   "type": "spikes",
+   "x": 496,
+   "y": 512
+  },
+  {
+   "type": "spikes",
+   "x": 1904,
+   "y": 512
+  },
+  {
+   "type": "vent",
+   "x": 368,
+   "y": 512
+  },
+  {
+   "type": "ruin",
+   "x": 2672,
+   "y": 544
+  },
+  {
+   "type": "brazier",
+   "x": 2160,
+   "y": 544
+  },
+  {
+   "type": "brazier",
+   "x": 2512,
+   "y": 672
+  },
+  {
+   "type": "ruin",
+   "x": 2320,
+   "y": 672
+  },
+  {
+   "type": "ruin",
+   "x": 2640,
+   "y": 704
+  },
+  {
+   "type": "brazier",
+   "x": 1872,
+   "y": 704
+  },
+  {
+   "type": "spikes",
+   "x": 848,
+   "y": 736
+  },
+  {
+   "type": "burnt",
+   "x": 1072,
+   "y": 736
+  },
+  {
+   "type": "spikes",
+   "x": 1200,
+   "y": 768
+  },
+  {
+   "type": "spikes",
+   "x": 2896,
+   "y": 768
+  },
+  {
+   "type": "burnt",
+   "x": 592,
+   "y": 800
+  },
+  {
+   "type": "burnt",
+   "x": 1712,
+   "y": 832
+  },
+  {
+   "type": "vent",
+   "x": 304,
+   "y": 832
+  },
+  {
+   "type": "ruin",
+   "x": 784,
+   "y": 864
+  },
+  {
+   "type": "spikes",
+   "x": 2640,
+   "y": 896
+  },
+  {
+   "type": "spikes",
+   "x": 656,
+   "y": 896
+  },
+  {
+   "type": "burnt",
+   "x": 2192,
+   "y": 896
+  },
+  {
+   "type": "vent",
+   "x": 2960,
+   "y": 896
+  },
+  {
+   "type": "ruin",
+   "x": 944,
+   "y": 928
+  },
+  {
+   "type": "brazier",
+   "x": 1424,
+   "y": 928
+  },
+  {
+   "type": "burnt",
+   "x": 368,
+   "y": 992
+  },
+  {
+   "type": "burnt",
+   "x": 2032,
+   "y": 992
+  },
+  {
+   "type": "vent",
+   "x": 1136,
+   "y": 992
+  },
+  {
+   "type": "skull",
+   "x": 1712,
+   "y": 992
+  },
+  {
+   "type": "spikes",
+   "x": 592,
+   "y": 1024
+  },
+  {
+   "type": "vent",
+   "x": 2896,
+   "y": 1024
+  },
+  {
+   "type": "vent",
+   "x": 2704,
+   "y": 1056
+  },
+  {
+   "type": "vent",
+   "x": 1904,
+   "y": 1088
+  },
+  {
+   "type": "brazier",
+   "x": 1008,
+   "y": 1088
+  },
+  {
+   "type": "burnt",
+   "x": 2736,
+   "y": 1184
+  },
+  {
+   "type": "skull",
+   "x": 368,
+   "y": 1184
+  },
+  {
+   "type": "ruin",
+   "x": 1936,
+   "y": 1216
+  },
+  {
+   "type": "ruin",
+   "x": 2672,
+   "y": 1280
+  },
+  {
+   "type": "ruin",
+   "x": 2480,
+   "y": 1312
+  },
+  {
+   "type": "burnt",
+   "x": 1104,
+   "y": 1312
+  },
+  {
+   "type": "skull",
+   "x": 464,
+   "y": 1312
+  },
+  {
+   "type": "spikes",
+   "x": 2096,
+   "y": 1376
+  },
+  {
+   "type": "burnt",
+   "x": 816,
+   "y": 1376
+  },
+  {
+   "type": "burnt",
+   "x": 272,
+   "y": 1376
+  },
+  {
+   "type": "burnt",
+   "x": 2768,
+   "y": 1408
+  },
+  {
+   "type": "ruin",
+   "x": 1328,
+   "y": 1440
+  },
+  {
+   "type": "burnt",
+   "x": 2384,
+   "y": 1440
+  },
+  {
+   "type": "spikes",
+   "x": 1872,
+   "y": 1472
+  },
+  {
+   "type": "spikes",
+   "x": 592,
+   "y": 1472
+  },
+  {
+   "type": "burnt",
+   "x": 1456,
+   "y": 1472
+  },
+  {
+   "type": "spikes",
+   "x": 1168,
+   "y": 1504
+  },
+  {
+   "type": "burnt",
+   "x": 1680,
+   "y": 1504
+  },
+  {
+   "type": "burnt",
+   "x": 2160,
+   "y": 1536
+  },
+  {
+   "type": "burnt",
+   "x": 816,
+   "y": 1536
+  },
+  {
+   "type": "skull",
+   "x": 208,
+   "y": 1536
+  },
+  {
+   "type": "burnt",
+   "x": 1808,
+   "y": 1600
+  },
+  {
+   "type": "vent",
+   "x": 2800,
+   "y": 1600
+  },
+  {
+   "type": "skull",
+   "x": 2448,
+   "y": 1600
+  },
+  {
+   "type": "brazier",
+   "x": 1040,
+   "y": 1600
+  },
+  {
+   "type": "spikes",
+   "x": 2608,
+   "y": 1632
+  },
+  {
+   "type": "burnt",
+   "x": 880,
+   "y": 1632
+  },
+  {
+   "type": "burnt",
+   "x": 496,
+   "y": 1632
+  },
+  {
+   "type": "vent",
+   "x": 2064,
+   "y": 1664
+  },
+  {
+   "type": "vent",
+   "x": 976,
+   "y": 1792
+  },
+  {
+   "type": "burnt",
+   "x": 1136,
+   "y": 1824
+  },
+  {
+   "type": "spikes",
+   "x": 880,
+   "y": 1856
+  },
+  {
+   "type": "burnt",
+   "x": 464,
+   "y": 1856
+  },
+  {
+   "type": "vent",
+   "x": 2576,
+   "y": 1856
+  },
+  {
+   "type": "vent",
+   "x": 2064,
+   "y": 1856
+  },
+  {
+   "type": "spikes",
+   "x": 2832,
+   "y": 1888
+  },
+  {
+   "type": "spikes",
+   "x": 624,
+   "y": 1920
+  },
+  {
+   "type": "spikes",
+   "x": 368,
+   "y": 1920
+  },
+  {
+   "type": "vent",
+   "x": 1200,
+   "y": 1920
+  },
+  {
+   "type": "vent",
+   "x": 2224,
+   "y": 1920
+  },
+  {
+   "type": "spikes",
+   "x": 1904,
+   "y": 1952
+  },
+  {
+   "type": "vent",
+   "x": 176,
+   "y": 1952
+  },
+  {
+   "type": "ruin",
+   "x": 272,
+   "y": 2016
+  },
+  {
+   "type": "spikes",
+   "x": 880,
+   "y": 2016
+  },
+  {
+   "type": "burnt",
+   "x": 2384,
+   "y": 2016
+  },
+  {
+   "type": "ruin",
+   "x": 592,
+   "y": 2048
+  },
+  {
+   "type": "ruin",
+   "x": 1968,
+   "y": 2080
+  },
+  {
+   "type": "spikes",
+   "x": 2512,
+   "y": 2080
+  },
+  {
+   "type": "brazier",
+   "x": 1232,
+   "y": 2080
+  },
+  {
+   "type": "brazier",
+   "x": 1424,
+   "y": 2112
+  },
+  {
+   "type": "brazier",
+   "x": 1680,
+   "y": 2112
+  },
+  {
+   "type": "burnt",
+   "x": 1072,
+   "y": 2112
+  },
+  {
+   "type": "burnt",
+   "x": 496,
+   "y": 2112
+  },
+  {
+   "type": "burnt",
+   "x": 1808,
+   "y": 2112
+  },
+  {
+   "type": "burnt",
+   "x": 2224,
+   "y": 2112
+  },
+  {
+   "type": "vent",
+   "x": 2800,
+   "y": 2112
+  },
+  {
+   "type": "vent",
+   "x": 336,
+   "y": 2176
+  }
+ ],
+ "blockedTerrains": [
+  "lava"
+ ],
+ "grid": [
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaabaaaaaaaaaaaaabbbaaabbbaaaaaaaaaaaaaaaaaabbbbaaabbaaaaaaaaaaaabbbaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaabbbbaaaaaaaaaaabbbbbbbbbbaaaaaaaaaaaaaaaaabbbbbbbbbbaaaaaabbaabbbbbbaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaabbbbbbaaabaaaaaabbbbbbbbbbbbaaaaaaaaaaaaaaabbbbbbbbbbbaaaabbbbbbbbbbbbbbbbaaaaaaaaaaaaa",
+  "aaaaabbbbbbbbbbbbbbbaaaabbbbbbbbbbbbbbbbaaaaaaaaaaabbbbbbbbbbbbbaabbbbbbbbbbbbbbbbbbaaaaaaaaaaaa",
+  "aaaabbbbbbbbbbbbbbbbaaabbbbbbbbbbbbbbbbbaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbaaaaaaaaaaaa",
+  "aaabbbbbbbbbbbbbbbbbaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccccccbbbbbbbaaaaaaaaa",
+  "aaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccbbbbbbaaaaaaaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccccccccccbbbbbbaaaaaaaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccccbbbbbaaaaaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccccccbbbbaaaaaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbaaabbbbbbbbbbbbbbbbbaaaaaaabbbbbbbbbbbbbbbbbbbbcccccccccccccccbbbbaaaaaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbaaabbbbbbbbbbbbbbbbaaaaaaaaaaabbbbbbbbbbbbbbbbbcccccccccccccccbbbbbaaaaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbaabbbbbbbbbbbbbbbbbaaaaaaaaaaabbbbbbbbbbbbbbbbbbcccccccccccccbbbbbbaaaaaaaa",
+  "aaaaaaaabbbbbbbbbbbbbbaaabbbbbbbbbbaabbaaaaaaaaaaaabbbbbbbbbbbaabbbbbbccccccccccccbbbbbbaaaaaaaa",
+  "aaaaaaaabbbbbbbbbbbbaaaaabbaabbbbaaaaaaaaaaaaaaaaaaaaaaabbbbbaaabbbbbbcccccccccccbbbbbbaaaaaaaaa",
+  "aaaaaaaabbbaaabbbabbaaaaabaaabbaaaaaaaaaaaaaaaaaaaaaaaaabbbbaaaabbbbbbccccccccccbbbbbbbaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaabaaaaabbaabbaaaabbaaaaaaaaaaaaaaaaaaabbbbaaaaaabbbbccbbbbbbbbbbbbbbaaaaaaaaaa",
+  "aaaaaaaaaaaaabbbaabbbaaabbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaabbbbaaaaaaaabbbbbbbbbbbbbbbbbbbaabbbaaaa",
+  "aaaaaaaaaaaabbbbabbbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaabbbbbaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbaaa",
+  "aaaaaaaaaabbbbbbbbbbbbaabbbbbbbbbbbbbbbbbaaaaaaaaaaaaabbbbbbbbbaaaaaabbaabbbbbbbbbbbbbbbbbbbbaaa",
+  "aaaaaababbbbbbbbbbbbbaaaabbbbbbbbbbbbbbbbaaaaaaaaaaaabbbbbbbbbbaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbaa",
+  "aaaaabbbbbbbbbbbbbbbaaaabbbbbbbbbbbbbbbbbaaaaaaaaaaabbbbbbbbbbbbaaaaaaaaaaaaaabbbbbbbbbbbbbbbbaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbccccbbbbbbbbbbbbbbbbbbbbbbbbbcbbbbbbaaaaaaaaaaaabbbbbbbbbbbbbbbaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbccccccccbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbbaaaaabbbbbbbbbbbbbbbbbbaa",
+  "aaaaaabbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccccccccccccccccccccccbbbbbbbbaaaaaabbbbbbbbbbbbbbbbbbaa",
+  "aaaaaabbbbbbbbbbbbbbbbbbbbbbbbbccbbbbbbbbbbbbbbbbbbbbbccccccbbbbbbbbbbaaaaaabbbbbbbbbbbbbbbbbbaa",
+  "aaaaaabbbbbbbbbbbbbbbbaaaabbbbbccbbbbbbbbbbbbbbbbbbbbbbccccbbbbbbbbbbbbaaaabbbbbbbbbbbbbbbbbbbaa",
+  "aaaaaabbbbbbbbbbbbbbbbaaaabbbbbccbbbbbaaaaaaaaaaabaabbbbbbbbbbbbbaaaaaaaaaaaaaaabbbbbbbbbbbbbbaa",
+  "aaaaaabbbbbbbbbbbbbbbaaaaabbbbbcbbbbbaaaaaaaaaaaaaaabbbbbbbbbbbbbaaaaaaaaaaaaaaabbbbbbbbbbbbbbaa",
+  "aaaaaaaaaabbbbbbbbbbaaaaaabbabbcbbbaaaaaaaaaaaaaaaaabbbbbbbbbbbbaaaaaaaaaaaaaaaabbbbbbbbbbbbbaaa",
+  "aaaaaaaaaabbbbbabbbaaaaaaaaaabbcbbaaaaaaaaaaaaaaaaaabbbbbbbbbbbaaaaaaaaaaaaaaaaaabbbbbbbbbbaaaaa",
+  "aaaaaaaaaabbbbbaaaaaaaaaaaaaabbcbbaaaaaaaaaaaaaaaaaaabaaabbbbbaaaaaaaaaaaaaaaaaaaaabbbbbbbaaaaaa",
+  "aaaaaaaaaabbbbbbaaaaaaaaaaaaabbcbbaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaa",
+  "aaaaaaaaaabbbbbbaaaaaaaaaaaaabbcbbaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaa",
+  "aaaaaaaaaabbbbbbaaaaaaaaaaaaabbcbbaaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaa",
+  "aaaaaaaaaaabbbbbaaaaaaaaaaabbbbcbbbaaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaaabbaaabbbbbaaaaaaaaa",
+  "aaaaaaaaaaabbbbbaaaaaaaaaabbbbbcbbbbaaaaaaaaaaaaaaaaaaaaaabbbbbbaaaaaaaaaaaabbbabbbbbbbaaaaaaaaa",
+  "aaaaaabbaabbbbbbaaaaaaaaabbbbbccbbbbaaaaaaaaaaaaaaaaaaaaaaabbbbbbaabbaaaaaabbbbbbbbbbbbbbbaaaaaa",
+  "aaaaabbbbbbbbbbbbbbbaaaabbbbbbccbbbbaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbaaaaabbbbbbbbbbbbbbbbaaaaaa",
+  "aaaabbbbbbbbbbbbbbbbaaabbbbbbbccbbbbbbbbaaaaaaaaaaaaaaaaabbbbbbbbbbbbaaaaabbbbbbbbbbbbbbbbaaaaaa",
+  "aaaabbbbbbbbbbbbbbbbaabbbbbbbcccbbbbbbbbbbbbbbbbaaabbaaabbbbbbbbbbbbbaaaabbbbbbbbbbbbbbbbbaaaaaa",
+  "aaabbbbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaa",
+  "aaaaabbbbbbbbbbbbbbbbbabbbbbbcccbbbbbbaaabbaaabbbbbbbbbbbbbbbbbbbbbbbbbaaaabbbbbbbbbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbaaabbbbbbccbbbbbaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbaaaabbbbbbbbbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbaabbbbbbbbbbbbbaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbaabbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaabaabbbbbbbbbbbbbbaaabbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbaaaabbbbbbbbbbbbbbaaaaaaa",
+  "aaaaaaaaabbbbbabbbbbaaaaabbaaabbbaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbaaaaaabbabbbbaaabbaaaaaaaa",
+  "aaaaaaaaabbbaaaababbaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaabbaaaabbbaaaaaaaaabaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaabbaabaaaaabaaabbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbabaaaabbbaaaaaaaaa",
+  "aaaaaaaabbaaabbbbbbbbaaabbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaabbbaaabaaaabbbbbbbbbbbbbaaaaaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaabbbbbaabbbbbbbbbbbbbbbbbbbbabbaaaaa",
+  "aaaaaabbbbbbbbbbbbbbbbabbbbbbbccbbbbbbaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbaaaa",
+  "aaaaabbbbbbbbbbbbbbbbbaabbbbbbcccbbbbbbbaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbaaabbbbbbbbbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbaaabbbbbbcccbbbbbbbbaaaaaaaaaaaaaaaaabbbbbbbbbbbbbaaabbbbbbbbbbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaabbbbbbbbbbbbbbbbbbbbbbbbbbbccccccbbbbbaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaabbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccbbbbbbbbbbbbbaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccbbbbbbbbbbbbbbbbbbbbbbbbbbbaaabbbbbbbbbbbbbbbbbaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbaaabbbbbbbbbbbbbbbbbbbcccccbbbbbbbbbbbbbbbbbbbbbbaaaabbbbbbbbbbbbbbbbaaaa",
+  "aaaaabbbbbbbbbbbbbbbbbaaaabbbbbbbbbbbaabbbbbbccccccbbbbbbbbbbbbbbbbbbbbaaaaabbbbbbbbbbbbbbbaaaaa",
+  "aaaaabbbbbbbbbbbbbbbbaaaaabbbbbbbbbbaaaaaaabbbcccccbbbbbaaaabbbbbbbbbbaaaaaaaaaabbbbbbaabbaaaaaa",
+  "aaaaaaaaabbbbbbbbbbbaaaaaaaaaaabbbaaaaaaaaabbbbcccbbbbaaaaaabbbbabbbbaaaaaaaaaaaabbbaaaaaaaaaaaa",
+  "aaaaaaaaaabbbbaabbbaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbaaaaaaaaaaaabbaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaabbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+ ],
+ "legend": {
+  "a": "lava",
+  "b": "ash",
+  "c": "stone"
+ },
+ "markers": {
+  "spawn": [
+   52,
+   68
+  ],
+  "exit": [
+   48,
+   67
+  ],
+  "boss": [
+   75,
+   13
+  ],
+  "packs": [
+   {
+    "zone": "ash",
+    "i": 0,
+    "x": 12,
+    "y": 46
+   },
+   {
+    "zone": "ash",
+    "i": 1,
+    "x": 30,
+    "y": 45
+   },
+   {
+    "zone": "ash",
+    "i": 2,
+    "x": 13,
+    "y": 62
+   },
+   {
+    "zone": "ash",
+    "i": 3,
+    "x": 31,
+    "y": 61
+   },
+   {
+    "zone": "pools",
+    "i": 0,
+    "x": 62,
+    "y": 46
+   },
+   {
+    "zone": "pools",
+    "i": 1,
+    "x": 82,
+    "y": 45
+   },
+   {
+    "zone": "pools",
+    "i": 2,
+    "x": 64,
+    "y": 62
+   },
+   {
+    "zone": "pools",
+    "i": 3,
+    "x": 83,
+    "y": 61
+   },
+   {
+    "zone": "quarry",
+    "i": 0,
+    "x": 12,
+    "y": 11
+   },
+   {
+    "zone": "quarry",
+    "i": 1,
+    "x": 31,
+    "y": 10
+   },
+   {
+    "zone": "quarry",
+    "i": 2,
+    "x": 13,
+    "y": 27
+   },
+   {
+    "zone": "quarry",
+    "i": 3,
+    "x": 32,
+    "y": 26
+   },
+   {
+    "zone": "court",
+    "i": 0,
+    "x": 58,
+    "y": 28
+   },
+   {
+    "zone": "court",
+    "i": 1,
+    "x": 87,
+    "y": 27
+   },
+   {
+    "zone": "court",
+    "i": 2,
+    "x": 57,
+    "y": 10
+   }
+  ]
+ }
+}

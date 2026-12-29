@@ -1,0 +1,314 @@
+{
+ "name": "rift",
+ "tile": 32,
+ "width": 52,
+ "height": 44,
+ "pixelWidth": 1664,
+ "pixelHeight": 1408,
+ "chunks": [
+  {
+   "x": 0,
+   "y": 0,
+   "file": "ground_0_0.png"
+  },
+  {
+   "x": 1024,
+   "y": 0,
+   "file": "ground_1_0.png"
+  },
+  {
+   "x": 0,
+   "y": 1024,
+   "file": "ground_0_1.png"
+  },
+  {
+   "x": 1024,
+   "y": 1024,
+   "file": "ground_1_1.png"
+  }
+ ],
+ "objectTypes": {
+  "rift": {
+   "file": "objects/rift.png",
+   "w": 211,
+   "h": 230,
+   "block": [
+    120,
+    24
+   ]
+  },
+  "sala": {
+   "file": "objects/sala.png",
+   "w": 192,
+   "h": 192,
+   "block": [
+    120,
+    56
+   ]
+  },
+  "weaver": {
+   "file": "objects/weaver.png",
+   "w": 168,
+   "h": 160,
+   "block": [
+    130,
+    60
+   ]
+  },
+  "lamp": {
+   "file": "objects/lamp.png",
+   "w": 48,
+   "h": 88,
+   "block": [
+    16,
+    10
+   ]
+  },
+  "tree": {
+   "file": "objects/tree.png",
+   "w": 112,
+   "h": 128,
+   "block": [
+    26,
+    14
+   ]
+  },
+  "statue": {
+   "file": "objects/statue.png",
+   "w": 64,
+   "h": 112,
+   "block": [
+    36,
+    18
+   ]
+  }
+ },
+ "objects": [
+  {
+   "type": "rift",
+   "x": 848,
+   "y": 320
+  },
+  {
+   "type": "statue",
+   "x": 720,
+   "y": 384
+  },
+  {
+   "type": "statue",
+   "x": 976,
+   "y": 384
+  },
+  {
+   "type": "lamp",
+   "x": 752,
+   "y": 480
+  },
+  {
+   "type": "lamp",
+   "x": 944,
+   "y": 480
+  },
+  {
+   "type": "sala",
+   "x": 560,
+   "y": 544
+  },
+  {
+   "type": "weaver",
+   "x": 1136,
+   "y": 544
+  },
+  {
+   "type": "lamp",
+   "x": 656,
+   "y": 576
+  },
+  {
+   "type": "lamp",
+   "x": 1040,
+   "y": 576
+  },
+  {
+   "type": "tree",
+   "x": 496,
+   "y": 768
+  },
+  {
+   "type": "tree",
+   "x": 1200,
+   "y": 768
+  },
+  {
+   "type": "lamp",
+   "x": 656,
+   "y": 832
+  },
+  {
+   "type": "lamp",
+   "x": 1040,
+   "y": 832
+  },
+  {
+   "type": "lamp",
+   "x": 144,
+   "y": 928
+  },
+  {
+   "type": "lamp",
+   "x": 336,
+   "y": 928
+  },
+  {
+   "type": "lamp",
+   "x": 1360,
+   "y": 928
+  },
+  {
+   "type": "lamp",
+   "x": 1552,
+   "y": 928
+  },
+  {
+   "type": "tree",
+   "x": 688,
+   "y": 992
+  },
+  {
+   "type": "tree",
+   "x": 1008,
+   "y": 992
+  },
+  {
+   "type": "lamp",
+   "x": 752,
+   "y": 1120
+  },
+  {
+   "type": "lamp",
+   "x": 944,
+   "y": 1120
+  },
+  {
+   "type": "lamp",
+   "x": 336,
+   "y": 1280
+  },
+  {
+   "type": "lamp",
+   "x": 528,
+   "y": 1280
+  },
+  {
+   "type": "lamp",
+   "x": 1168,
+   "y": 1280
+  },
+  {
+   "type": "lamp",
+   "x": 1360,
+   "y": 1280
+  }
+ ],
+ "blockedTerrains": [
+  "void"
+ ],
+ "grid": [
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaabbbbbbbbbaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaabbbbccccbbbbbaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaabbbccccccbbbbaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaabbbcccccccbbbaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaabbbbccccccbbbaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaabbbbbbcccbbbbaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaabbbbbbbbcccccccbbbbbbbbbaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaabbbbbbbbcccccccccbbbbbbbbaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaabbbbbbbccccccccccbbbbbbbbaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaabbbbbbbbcccccccccccbbbbbbbaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaabbbbbbbbcccccccccccbbbbbbbaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaabbbbbbbbcccccccccccbbbbbbbbaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaabbbbbbbbcccccccccbbbbbbbbbaaaaaaaaaaaa",
+  "aaaaabbbbaabbbbbbbbbbbbccccccccbbbbbbbbbbbaabbbbaaaa",
+  "aaaabbbbbbbbbbbbbbbbbbbccccccbbbbbbbbbbbbbbbbbbbaaaa",
+  "aaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaa",
+  "aaabbbbbbbbbbaabbbbbbbbbbbbbbbbbbbbbbbaabbbbbbbbbbaa",
+  "aaaabbbbbbbaaaaabbbbbbbbbbbbbbbbbbbbbaaaaabbbbbbbbaa",
+  "aaaaabbbbbaaaaaaaabbbbbbbbbbbbbbbbbbaaaaaabbbbbbbaaa",
+  "aaaaabbbbaaaaaaaaabbbbbbbbbbbbbbbbbbaaaaaaaabbbbaaaa",
+  "aaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaabbbbaaaabbbbbaaaabbbbaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaabbbbbaaaabbbbbaaaabbbbbaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaabbbbbaaaaabbbbbaaaaabbbbbaaaaaaaaaaaaa",
+  "aaaaaaaaaaaabbbbbbaaaaaabbbbbaaaaaabbbbbbaaaaaaaaaaa",
+  "aaaaaaaaaabbbbbbbaaaaaaabbbbbaaaaaaabbbbbbbaaaaaaaaa",
+  "aaaaaaaaabbbbbbbbaaaaaaabbbbbaaaaaabbbbbbbbbaaaaaaaa",
+  "aaaaaaaaaabbbbbbbaaaaaaabbbbbaaaaaabbbbbbbbbaaaaaaaa",
+  "aaaaaaaaaabbbbbbbaaaaaaabbbbbaaaaaabbbbbbbbaaaaaaaaa",
+  "aaaaaaaaaaabbbbbaaaaaaaabbbbbaaaaaaaabbbbbbaaaaaaaaa",
+  "aaaaaaaaaaabbbbaaaaaaaaabbbbbaaaaaaaaabbbbaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaabbbaaaaaaaaaaaaaaaaaaaaaaaa"
+ ],
+ "legend": {
+  "a": "void",
+  "b": "marble",
+  "c": "star"
+ },
+ "markers": {
+  "spawn": [
+   26,
+   33
+  ],
+  "exit": [
+   26,
+   40
+  ],
+  "gates": {
+   "fire": [
+    7,
+    27
+   ],
+   "ice": [
+    13,
+    38
+   ],
+   "bolt": [
+    39,
+    38
+   ],
+   "throne": [
+    45,
+    27
+   ]
+  },
+  "packs": [],
+  "npcs": {
+   "weaver": [
+    31,
+    18
+   ],
+   "guide": [
+    23,
+    28
+   ],
+   "shop": [
+    18,
+    19
+   ],
+   "forge": [
+    14,
+    20
+   ]
+  }
+ }
+}

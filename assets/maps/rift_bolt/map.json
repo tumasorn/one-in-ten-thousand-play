@@ -1,0 +1,875 @@
+{
+ "name": "rift_bolt",
+ "tile": 32,
+ "width": 96,
+ "height": 72,
+ "pixelWidth": 3072,
+ "pixelHeight": 2304,
+ "chunks": [
+  {
+   "x": 0,
+   "y": 0,
+   "file": "ground_0_0.png"
+  },
+  {
+   "x": 1024,
+   "y": 0,
+   "file": "ground_1_0.png"
+  },
+  {
+   "x": 2048,
+   "y": 0,
+   "file": "ground_2_0.png"
+  },
+  {
+   "x": 0,
+   "y": 1024,
+   "file": "ground_0_1.png"
+  },
+  {
+   "x": 1024,
+   "y": 1024,
+   "file": "ground_1_1.png"
+  },
+  {
+   "x": 2048,
+   "y": 1024,
+   "file": "ground_2_1.png"
+  },
+  {
+   "x": 0,
+   "y": 2048,
+   "file": "ground_0_2.png"
+  },
+  {
+   "x": 1024,
+   "y": 2048,
+   "file": "ground_1_2.png"
+  },
+  {
+   "x": 2048,
+   "y": 2048,
+   "file": "ground_2_2.png"
+  }
+ ],
+ "objectTypes": {
+  "gate": {
+   "file": "objects/gate.png",
+   "w": 256,
+   "h": 224,
+   "block": [
+    200,
+    40
+   ]
+  },
+  "tree": {
+   "file": "objects/tree.png",
+   "w": 96,
+   "h": 112,
+   "block": [
+    22,
+    12
+   ]
+  },
+  "crystal": {
+   "file": "objects/crystal.png",
+   "w": 80,
+   "h": 88,
+   "block": [
+    40,
+    16
+   ]
+  },
+  "pillar": {
+   "file": "objects/pillar.png",
+   "w": 56,
+   "h": 104,
+   "block": [
+    32,
+    14
+   ]
+  },
+  "drum": {
+   "file": "objects/drum.png",
+   "w": 80,
+   "h": 80,
+   "block": [
+    56,
+    20
+   ]
+  },
+  "lamp": {
+   "file": "objects/lamp.png",
+   "w": 48,
+   "h": 80,
+   "block": [
+    16,
+    10
+   ]
+  },
+  "axe": {
+   "file": "objects/axe.png",
+   "w": 72,
+   "h": 88,
+   "block": [
+    36,
+    16
+   ]
+  }
+ },
+ "objects": [
+  {
+   "type": "pillar",
+   "x": 1712,
+   "y": 224
+  },
+  {
+   "type": "gate",
+   "x": 1552,
+   "y": 256
+  },
+  {
+   "type": "pillar",
+   "x": 816,
+   "y": 256
+  },
+  {
+   "type": "drum",
+   "x": 2800,
+   "y": 256
+  },
+  {
+   "type": "crystal",
+   "x": 336,
+   "y": 256
+  },
+  {
+   "type": "tree",
+   "x": 1328,
+   "y": 256
+  },
+  {
+   "type": "axe",
+   "x": 496,
+   "y": 288
+  },
+  {
+   "type": "pillar",
+   "x": 2672,
+   "y": 288
+  },
+  {
+   "type": "tree",
+   "x": 2896,
+   "y": 320
+  },
+  {
+   "type": "drum",
+   "x": 1264,
+   "y": 352
+  },
+  {
+   "type": "drum",
+   "x": 1840,
+   "y": 352
+  },
+  {
+   "type": "axe",
+   "x": 720,
+   "y": 352
+  },
+  {
+   "type": "tree",
+   "x": 2544,
+   "y": 352
+  },
+  {
+   "type": "pillar",
+   "x": 1296,
+   "y": 384
+  },
+  {
+   "type": "lamp",
+   "x": 1808,
+   "y": 384
+  },
+  {
+   "type": "pillar",
+   "x": 1008,
+   "y": 384
+  },
+  {
+   "type": "pillar",
+   "x": 176,
+   "y": 416
+  },
+  {
+   "type": "pillar",
+   "x": 624,
+   "y": 416
+  },
+  {
+   "type": "tree",
+   "x": 2192,
+   "y": 416
+  },
+  {
+   "type": "tree",
+   "x": 2416,
+   "y": 416
+  },
+  {
+   "type": "tree",
+   "x": 1968,
+   "y": 448
+  },
+  {
+   "type": "tree",
+   "x": 2672,
+   "y": 448
+  },
+  {
+   "type": "pillar",
+   "x": 1168,
+   "y": 448
+  },
+  {
+   "type": "pillar",
+   "x": 784,
+   "y": 480
+  },
+  {
+   "type": "tree",
+   "x": 496,
+   "y": 480
+  },
+  {
+   "type": "axe",
+   "x": 304,
+   "y": 512
+  },
+  {
+   "type": "axe",
+   "x": 944,
+   "y": 512
+  },
+  {
+   "type": "pillar",
+   "x": 1808,
+   "y": 576
+  },
+  {
+   "type": "lamp",
+   "x": 1296,
+   "y": 576
+  },
+  {
+   "type": "drum",
+   "x": 2800,
+   "y": 576
+  },
+  {
+   "type": "lamp",
+   "x": 1648,
+   "y": 704
+  },
+  {
+   "type": "pillar",
+   "x": 1456,
+   "y": 704
+  },
+  {
+   "type": "tree",
+   "x": 2768,
+   "y": 704
+  },
+  {
+   "type": "lamp",
+   "x": 1264,
+   "y": 736
+  },
+  {
+   "type": "pillar",
+   "x": 272,
+   "y": 768
+  },
+  {
+   "type": "tree",
+   "x": 2864,
+   "y": 768
+  },
+  {
+   "type": "lamp",
+   "x": 848,
+   "y": 768
+  },
+  {
+   "type": "pillar",
+   "x": 1104,
+   "y": 800
+  },
+  {
+   "type": "tree",
+   "x": 1968,
+   "y": 800
+  },
+  {
+   "type": "drum",
+   "x": 2320,
+   "y": 800
+  },
+  {
+   "type": "pillar",
+   "x": 464,
+   "y": 864
+  },
+  {
+   "type": "axe",
+   "x": 176,
+   "y": 864
+  },
+  {
+   "type": "drum",
+   "x": 2640,
+   "y": 864
+  },
+  {
+   "type": "pillar",
+   "x": 656,
+   "y": 896
+  },
+  {
+   "type": "tree",
+   "x": 2928,
+   "y": 928
+  },
+  {
+   "type": "pillar",
+   "x": 1040,
+   "y": 960
+  },
+  {
+   "type": "pillar",
+   "x": 112,
+   "y": 960
+  },
+  {
+   "type": "crystal",
+   "x": 560,
+   "y": 960
+  },
+  {
+   "type": "pillar",
+   "x": 2064,
+   "y": 960
+  },
+  {
+   "type": "axe",
+   "x": 400,
+   "y": 992
+  },
+  {
+   "type": "tree",
+   "x": 2416,
+   "y": 992
+  },
+  {
+   "type": "tree",
+   "x": 2640,
+   "y": 992
+  },
+  {
+   "type": "tree",
+   "x": 784,
+   "y": 1024
+  },
+  {
+   "type": "tree",
+   "x": 2832,
+   "y": 1056
+  },
+  {
+   "type": "crystal",
+   "x": 2320,
+   "y": 1056
+  },
+  {
+   "type": "pillar",
+   "x": 304,
+   "y": 1088
+  },
+  {
+   "type": "crystal",
+   "x": 2160,
+   "y": 1120
+  },
+  {
+   "type": "crystal",
+   "x": 368,
+   "y": 1184
+  },
+  {
+   "type": "tree",
+   "x": 2768,
+   "y": 1216
+  },
+  {
+   "type": "crystal",
+   "x": 2128,
+   "y": 1248
+  },
+  {
+   "type": "pillar",
+   "x": 944,
+   "y": 1280
+  },
+  {
+   "type": "axe",
+   "x": 1552,
+   "y": 1312
+  },
+  {
+   "type": "crystal",
+   "x": 1072,
+   "y": 1312
+  },
+  {
+   "type": "tree",
+   "x": 368,
+   "y": 1344
+  },
+  {
+   "type": "crystal",
+   "x": 2736,
+   "y": 1344
+  },
+  {
+   "type": "pillar",
+   "x": 2224,
+   "y": 1344
+  },
+  {
+   "type": "crystal",
+   "x": 1936,
+   "y": 1376
+  },
+  {
+   "type": "crystal",
+   "x": 1680,
+   "y": 1376
+  },
+  {
+   "type": "tree",
+   "x": 1264,
+   "y": 1408
+  },
+  {
+   "type": "crystal",
+   "x": 880,
+   "y": 1408
+  },
+  {
+   "type": "tree",
+   "x": 272,
+   "y": 1408
+  },
+  {
+   "type": "tree",
+   "x": 624,
+   "y": 1440
+  },
+  {
+   "type": "crystal",
+   "x": 1840,
+   "y": 1440
+  },
+  {
+   "type": "crystal",
+   "x": 2448,
+   "y": 1440
+  },
+  {
+   "type": "pillar",
+   "x": 2832,
+   "y": 1440
+  },
+  {
+   "type": "lamp",
+   "x": 1424,
+   "y": 1440
+  },
+  {
+   "type": "crystal",
+   "x": 2256,
+   "y": 1472
+  },
+  {
+   "type": "tree",
+   "x": 784,
+   "y": 1504
+  },
+  {
+   "type": "tree",
+   "x": 496,
+   "y": 1536
+  },
+  {
+   "type": "tree",
+   "x": 1168,
+   "y": 1536
+  },
+  {
+   "type": "crystal",
+   "x": 2576,
+   "y": 1536
+  },
+  {
+   "type": "crystal",
+   "x": 2192,
+   "y": 1568
+  },
+  {
+   "type": "crystal",
+   "x": 880,
+   "y": 1568
+  },
+  {
+   "type": "lamp",
+   "x": 208,
+   "y": 1568
+  },
+  {
+   "type": "crystal",
+   "x": 2800,
+   "y": 1600
+  },
+  {
+   "type": "crystal",
+   "x": 1968,
+   "y": 1600
+  },
+  {
+   "type": "crystal",
+   "x": 368,
+   "y": 1600
+  },
+  {
+   "type": "lamp",
+   "x": 1040,
+   "y": 1632
+  },
+  {
+   "type": "tree",
+   "x": 368,
+   "y": 1728
+  },
+  {
+   "type": "crystal",
+   "x": 2736,
+   "y": 1760
+  },
+  {
+   "type": "crystal",
+   "x": 2064,
+   "y": 1792
+  },
+  {
+   "type": "tree",
+   "x": 464,
+   "y": 1856
+  },
+  {
+   "type": "crystal",
+   "x": 2800,
+   "y": 1856
+  },
+  {
+   "type": "pillar",
+   "x": 1168,
+   "y": 1856
+  },
+  {
+   "type": "lamp",
+   "x": 272,
+   "y": 1856
+  },
+  {
+   "type": "crystal",
+   "x": 2192,
+   "y": 1888
+  },
+  {
+   "type": "tree",
+   "x": 880,
+   "y": 1920
+  },
+  {
+   "type": "tree",
+   "x": 592,
+   "y": 1920
+  },
+  {
+   "type": "lamp",
+   "x": 1936,
+   "y": 1920
+  },
+  {
+   "type": "tree",
+   "x": 720,
+   "y": 1952
+  },
+  {
+   "type": "crystal",
+   "x": 2576,
+   "y": 1952
+  },
+  {
+   "type": "tree",
+   "x": 2384,
+   "y": 1952
+  },
+  {
+   "type": "crystal",
+   "x": 2256,
+   "y": 2016
+  },
+  {
+   "type": "tree",
+   "x": 272,
+   "y": 2048
+  },
+  {
+   "type": "tree",
+   "x": 976,
+   "y": 2048
+  },
+  {
+   "type": "tree",
+   "x": 496,
+   "y": 2048
+  },
+  {
+   "type": "crystal",
+   "x": 2768,
+   "y": 2048
+  },
+  {
+   "type": "crystal",
+   "x": 1808,
+   "y": 2048
+  },
+  {
+   "type": "tree",
+   "x": 1296,
+   "y": 2048
+  },
+  {
+   "type": "crystal",
+   "x": 2000,
+   "y": 2080
+  },
+  {
+   "type": "crystal",
+   "x": 1136,
+   "y": 2080
+  },
+  {
+   "type": "lamp",
+   "x": 1424,
+   "y": 2112
+  },
+  {
+   "type": "lamp",
+   "x": 1680,
+   "y": 2112
+  }
+ ],
+ "blockedTerrains": [
+  "void"
+ ],
+ "grid": [
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaabbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaabbaaabbbbaaaaaaaaaaabbbaaaaaaaaaaaaaaaabbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaabbaaabbbaaaaaa",
+  "aaaabbbbbbbbbbaaaaaaaaaabbbbbabbbaaaaaabbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbaaaaa",
+  "aaabbbbbbbbbbbbbbbaaaabbbbbbbbbbbaaaaabbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbaabaa",
+  "aabbbbbbbbbbbbbbbbaaaabbbbbbbbbbbaaaabbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbaa",
+  "aabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaabbbbbbbccccccccbbbbbbbbaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbaa",
+  "aabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccccccccbbbbbbbaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbaa",
+  "aabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccccccccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaa",
+  "aaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaa",
+  "aaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccccccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaa",
+  "aaabbbbbbbbbbbbbbbbabbbbbbbbbbbbbbbbbbbbbcccccccccccccccbbbbbbbbbbbbbbaaaaaaaaaabbbbbbbbbbbbaaaa",
+  "aaabbbbbbbbbbbbbbbbaaaabbbbbbbbbbbaaabbbbbcccccccccccccbbbbbbaaaaaaaaaaaaaaaaaaabbbbbbbbbbbaaaaa",
+  "aaabbbabbbbbbbaabbaaaaabbbbbbbbbbaaaabbbbbcccccccccccccbbbbbbaaaaaaaaaaaaaaaaaaabbbabbbbbbaaaaaa",
+  "aaaaaaaabbbbaaaaaaaaaaabbbaaabbbaaaabbbbbbccccccccccccbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaabbbbaaaaaaa",
+  "aaaaaaaabbbbaaaaaaaaaaaaaaaaaaaaaaaabbbbbcccccccccccccccbbbbaaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaa",
+  "aaaaaaaabbbbaaaaaaaaaaaaaaaaaaaaaaaaabbbccccbcccccccbcccccbbaaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaa",
+  "aaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaabbbbccccbbbbbccbbbbccccbbbaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaa",
+  "aaaaaabbbbbbaaaaaaaaaaaaaaabaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaabbaaaaaaaaaaaaaabbbbbaaaaaa",
+  "aaaaabbbbbbbbbaaaaaaaaaaabbbbaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaabbbbaaaaaaaaaaabbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbaaaaaaaaaabbbbbaabbbbbbbbbbaaabbbbbbbbbbbaabbbbbbbbbbbbbbbbbbbaaaaabbbbbbbbbbaaaaa",
+  "aaabbbbbbbbbbbbaaaaaaaabbbbbbbbbbbbbbbbaaaaaabbbbaaabbaaaabbbbbbbbbbbbbbbbbbaaaabbbbbbbbbbbbabaa",
+  "aabbbbbbbbbbbbbbbbaaaabbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaabbbbbcccbbbbbbbbbaaaabbbbbbbbbbbbbbaa",
+  "aabbbbbbbbbbbbbbbbbbbbbbbbbbccccbbbbaaaaaaaaaaaaaaaaaaaaaaaaaabbccccbbbbbbbbbbbbbbbbbbbbbbbbbbaa",
+  "aabbbbbbbbbbbbbbbbbbbbbbbbbcccccbbaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbcccccbbbbbbbbbbbbbbbbbbbbbbbbaa",
+  "aabbbbbbbbbbbbbbbbbbbbbbbbccccbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbccccbbbbbbbbbbbbbbbbbbbbbbbaa",
+  "aabbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbaa",
+  "aabbbbbbbbbbbbbbbbbbbbbbbbbccbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbccbbbbbbbbbbbbbbbbbbbbbbbbaa",
+  "aaabbbbbbbbbbbbbaaaabbbbbbbccbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbcccbbbbbbbaaaabbbbbbbbbbbbaaa",
+  "aaabbbbbbbbbbbbaaaaaaaabbbbbbcbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbcbbbbbbbbaaaaabbbbbbbbbbbaaaa",
+  "aaabbbbbbbbbbbaaaaaaaaaabbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbaaaaabbbabbbbbbaaaaa",
+  "aaabbaaabbbbbaaaaaaaaaaabbabbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbabbbaaaaaaaaaabbbbbaaaaaaa",
+  "aaaaaaaaabbbbaaaaaaaaaaaaaabbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbaabaaaaaaaaaaabbbbaaaaaaaa",
+  "aaaaaaaaabbbbaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaabbbbaaaaaaaa",
+  "aaaaaaaaabbbbaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaabbbbaaaaaaaa",
+  "aaaaaaaaabbbbabaaaaaaaaaaaaabbbbaaaaaaaaaaaaaaabbbbaaaaaaaaaaabbbbbbbaaaaaaaaaaaaaaabbbbaaaaaaaa",
+  "aaaaaaaaabbbbbbaaaaaaaaaaaabbbbbbbbbaaaaaaaaabbbbbbbaaaaaaaaabbbbbbbbbbaaaaaaaaaaabbbbbbaaaaaaaa",
+  "aaaaaabbaabbbbbbaaaaaaaaaabbbbbbbbbbaaaaaaaabbbbbbbbbbaaaaaabbbbbbcbbbbaaaaaaaaaabbbbbbbbbbaaaaa",
+  "aaaaabbbbbbbbbbbbbbbaaaaabbbbcccbbbbbaaaaaabbbbcccbbbbbaaaabbbbbbcccbbbaaaaaaaaabbbbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbbbbbbbaaaabbbbbbccbbbbbbbbbbbbbbcccccbbbbbbbbbbbbbbcccbbbbbbaaaaabbbbbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbbbbbbbbbbccbbbbbbbbbbbbbccccccbbbbbbbbbbbbbbccbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbaaa",
+  "aaaaaabbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbbbbbbbbbbbbbabbbbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbaaa",
+  "aaaaaabbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbaaaaaaaabbbbaaaaabbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbaaaaaaaaaaaaaaaaaabbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbaaaa",
+  "aaaaabbbbbbbbbbbbbbbbaaaabbbbbbccbbbbbaaaaaaaaaaaaaaaaaaaaabbbbbccbbbbbbaaaabbbbbbbbbbbbbbbbaaaa",
+  "aaaaabbbbbbbbbbbbbbbaaaaabbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbaaaaaaaaabbbbbbbbbbbaaaaa",
+  "aaaaaaaaabbbbbbaaabaaaaaabbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbaaaaaaaaaabbbbbbbbbbaaaaaa",
+  "aaaaaaaaaabbbbbaaaaaaaaaaabaaabbbbaaaaaaaaaaaaaaaaaaaaaaaaaabbaaabbbbaaaaaaaaaaabbbbbbbbbaaaaaaa",
+  "aaaaaaaaaabbbbbaaaaaaaaaaaaaaabbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbaaaaaaaaaaaaaabbbbbaaaaaaaaa",
+  "aaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaa",
+  "aaaaaaaabbbbbbbbbaaaaaaaaaaaabbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbaaaaaaaaaaaaaaabbbbbaaaaaaaaa",
+  "aaaaaaabbbbbbbbbbaaaaaaaaaaabbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaabaaabbbbbaaaaaaaaa",
+  "aaaaaabbbbbbbbbbbaaaaaaaaaabbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbaaaaaabbbbbbbbbbbbbbbaaaa",
+  "aaaaabbbbbbbbbbbbbabaaaaaabbbbbcccbbbbaaaaaaaaaaaaaaaaaaaaabbbbbcbbbbbbaaaaaabbbbbbbbbbbbbbbaaaa",
+  "aaaaabbbbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbaaaaaaaaaaaaaaaaaabbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbaaaa",
+  "aaaabbbbbbbbbbbbbbbbbbbbbbbbbbbcccbbbbbbbaaaaaaaaaaaaaaaaabbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbbbbbbbbbbbcccccbbbbbaaaaaaaaaaaaaaaabbbbcccccbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaaabbbbbbbbbbbbbbbbbbbbbbbbbbbccccccccbbbaaaaaaaaaaaaabbbbbcccccbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaa",
+  "aaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbccccbbbbbbbbbbbbbbbbbbbbcccbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaa",
+  "aaaaaaabbbbbbbbbbbaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaabbbbbbbbbbbbabaaaa",
+  "aaaaaaabbbbbbbbbbbaaaaaaaaabbbbbbbbbbbbbbbbcccbbbbccccbbbbbbbbbbbbbbbbbbaaaaaabbbbbbbbbbaaaaaaaa",
+  "aaaaaaabbbabbbbbaaaaaaaaaaabbbbabbbbbaabbbbbbccccccccbbbbbaaabbbbbaabbbaaaaaaaaaaabbbbbaaaaaaaaa",
+  "aaaaaaaaaaaabbbaaaaaaaaaaaaaaaaaabbbaaaaabbbbcccccccbbbbaaaaabbbaaaaaaaaaaaaaaaaaabbbaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbcccccbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbcccbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+ ],
+ "legend": {
+  "a": "void",
+  "b": "cloud",
+  "c": "stone"
+ },
+ "markers": {
+  "spawn": [
+   52,
+   68
+  ],
+  "exit": [
+   48,
+   67
+  ],
+  "boss": [
+   48,
+   14
+  ],
+  "packs": [
+   {
+    "zone": "cliff",
+    "i": 0,
+    "x": 32,
+    "y": 60
+   },
+   {
+    "zone": "cliff",
+    "i": 1,
+    "x": 12,
+    "y": 60
+   },
+   {
+    "zone": "cliff",
+    "i": 2,
+    "x": 12,
+    "y": 45
+   },
+   {
+    "zone": "cliff",
+    "i": 3,
+    "x": 31,
+    "y": 45
+   },
+   {
+    "zone": "storm",
+    "i": 0,
+    "x": 64,
+    "y": 60
+   },
+   {
+    "zone": "storm",
+    "i": 1,
+    "x": 84,
+    "y": 60
+   },
+   {
+    "zone": "storm",
+    "i": 2,
+    "x": 84,
+    "y": 45
+   },
+   {
+    "zone": "storm",
+    "i": 3,
+    "x": 65,
+    "y": 45
+   },
+   {
+    "zone": "bastion",
+    "i": 0,
+    "x": 27,
+    "y": 28
+   },
+   {
+    "zone": "bastion",
+    "i": 1,
+    "x": 9,
+    "y": 28
+   },
+   {
+    "zone": "bastion",
+    "i": 2,
+    "x": 10,
+    "y": 11
+   },
+   {
+    "zone": "bastion",
+    "i": 3,
+    "x": 27,
+    "y": 11
+   },
+   {
+    "zone": "choir",
+    "i": 0,
+    "x": 69,
+    "y": 28
+   },
+   {
+    "zone": "choir",
+    "i": 1,
+    "x": 87,
+    "y": 28
+   },
+   {
+    "zone": "choir",
+    "i": 2,
+    "x": 86,
+    "y": 11
+   }
+  ]
+ }
+}
