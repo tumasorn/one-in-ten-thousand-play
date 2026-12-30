@@ -1230,5 +1230,60 @@
    0.42
   ],
   "loop": true
+ },
+ "oo_lotus": {
+  "frames": 15,
+  "fps": 15.87,
+  "w": 160,
+  "h": 120,
+  "origin": [
+   0.5,
+   0.65
+  ],
+  "loop": false
+ },
+ "oo_hunt": {
+  "frames": 32,
+  "fps": 15.87,
+  "w": 90,
+  "h": 70,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": true
+ },
+ "oo_hunt_full": {
+  "frames": 32,
+  "fps": 15.87,
+  "w": 90,
+  "h": 70,
+  "origin": [
+   0.5,
+   0.5
+  ],
+  "loop": true
+ },
+ "oo_iron": {
+  "frames": 16,
+  "fps": 12.05,
+  "w": 94,
+  "h": 66,
+  "origin": [
+   0.5,
+   0.7121
+  ],
+  "loop": true
+ },
+ "oo_iron_ready": {
+  "frames": 16,
+  "fps": 10.0,
+  "w": 74,
+  "h": 36,
+  "origin": [
+   0.5,
+   0.5556
+  ],
+  "loop": true
  }
 }
