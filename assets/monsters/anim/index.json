@@ -2532,5 +2532,65 @@
   "atlas": "rift_bolt_atlas",
   "dirs": true,
   "stride": 58
+ },
+ "rwb_fire": {
+  "w": 128,
+  "h": 128,
+  "anchor": [
+   0.5,
+   0.9531
+  ],
+  "facing": "front",
+  "atlas": "rwb_atlas",
+  "fps": {
+   "walk": 6,
+   "idle": 6,
+   "attack": 10
+  },
+  "anims": {
+   "idle": 8,
+   "attack": 8,
+   "walk": 8
+  }
+ },
+ "rwb_ice": {
+  "w": 128,
+  "h": 128,
+  "anchor": [
+   0.5,
+   0.9531
+  ],
+  "facing": "front",
+  "atlas": "rwb_atlas",
+  "fps": {
+   "walk": 6,
+   "idle": 6,
+   "attack": 10
+  },
+  "anims": {
+   "idle": 8,
+   "attack": 8,
+   "walk": 8
+  }
+ },
+ "rwb_bolt": {
+  "w": 128,
+  "h": 128,
+  "anchor": [
+   0.5,
+   0.9531
+  ],
+  "facing": "front",
+  "atlas": "rwb_atlas",
+  "fps": {
+   "walk": 6,
+   "idle": 6,
+   "attack": 10
+  },
+  "anims": {
+   "idle": 8,
+   "attack": 8,
+   "walk": 8
+  }
  }
 }
